@@ -13,7 +13,7 @@
 ## Activities
 
 1. Team Members
-2. Product Vision Board
+2. [Product Vision Board](Product-Vision-Board)
 3. Information Gathering
 4. Project References
 5. Functional Requirements

@@ -15,7 +15,7 @@
 
 ## Activities
 
-1. Team Members
+1. [Team Members](Team-Members)
 2. [Product Vision Board](Product-Vision-Board)
 3. Information Gathering
 4. Project References

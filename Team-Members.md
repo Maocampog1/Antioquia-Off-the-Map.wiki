@@ -1,5 +1,3 @@
-# Team Members
-
 **SCRUM Master**: 
 
 Maria Alejandra Ocampo

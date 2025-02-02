@@ -2,7 +2,7 @@
 
 ## Deliverables
 
-1. Deliverable 1: Project Definition and Software Requirements Specification
+1. [Deliverable 1: Project Definition and Software Requirements Specification](Deliverable-1)
 
 ## Reports
 

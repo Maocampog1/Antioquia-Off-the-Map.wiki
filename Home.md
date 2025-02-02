@@ -17,7 +17,7 @@
 
 1. [Team Members](Team-Members)
 2. [Product Vision Board](Product-Vision-Board)
-3. Information Gathering
+3. [Information Gathering](Information-Gathering)
 4. Project References
 5. Functional Requirements
 6. Domain Model

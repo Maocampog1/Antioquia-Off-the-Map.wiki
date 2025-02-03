@@ -18,8 +18,9 @@
 1. [Team Members](Team-Members)
 2. [Product Vision Board](Product-Vision-Board)
 3. [Information Gathering](Information-Gathering)
-4. Project References
-5. Functional Requirements
-6. Domain Model
+4. [Requirements Priorization](Requirements-Priorization)
+5. Project References
+6. Functional Requirements
+7. Domain Model
 
 

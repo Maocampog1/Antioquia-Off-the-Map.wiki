@@ -1,1 +1,26 @@
-Hola
+We used the **MoSCoW method** to categorizes the requirements into four levels of priority: Must-Have (M), Should-Have (S), Could-Have (C), and Won't-Have (W) 
+
+1. Landing Page (M)
+2. Municipalities List (M)
+3. Detailed page of each municipality (M)
+4. Advanced Search (S)
+5. Interactive maps (C)
+6. Routes recommendation (S)
+7. Gastronomic information (M)
+8. Accommodation guide (S)
+9. Events calendar (M)
+10. Login and Register system (Ç)
+11. User contribution section (Ç)
+12. Rating system (C)
+13. Favorites function (S)
+14. Contact us form (W)
+15. Real time stats (M)
+16. Report generation system (W)
+17. Moderation system (C)
+18. Basic SEO (S)
+19. Create social media (C)
+20. User segmentation system (M)
+21. Non-connection mode (W)
+22. Suggestions forms (C)
+23. Basic API (W) ??? 
+ 

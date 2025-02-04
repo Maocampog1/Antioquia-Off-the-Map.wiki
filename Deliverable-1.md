@@ -29,7 +29,7 @@
 
 ## 1. Introduction  
 ### 1.1 Purpose  
-*(The purpose of the "Antioquia Off the Map" project is to address the lack of visibility and promotion for municipalities in Antioquia that have significant tourism potential but remain overshadowed by more popular destinations like Medellín, Guatapé, and Jardín. This issue often results in unequal tourism distribution, limited economic growth for local communities, and missed opportunities for travelers to explore authentic cultural and natural experiences. "Antioquia Off the Map" was conceived to offer a solution by providing a centralized platform that highlights these lesser-known towns, offering detailed information on routes, accommodations, restaurants, and events. The project aims to promote equitable tourism development, support local economies, and inspire travelers to discover the hidden gems of Antioquia.)*
+*The purpose of the "Antioquia Off the Map" project is to address the lack of visibility and promotion for municipalities in Antioquia that have significant tourism potential but remain overshadowed by more popular destinations like Medellín, Guatapé, and Jardín. This issue often results in unequal tourism distribution, limited economic growth for local communities, and missed opportunities for travelers to explore authentic cultural and natural experiences. "Antioquia Off the Map" was conceived to offer a solution by providing a centralized platform that highlights these lesser-known towns, offering detailed information on routes, accommodations, restaurants, and events. The project aims to promote equitable tourism development, support local economies, and inspire travelers to discover the hidden gems of Antioquia.*
 
 ### 1.2 Scope  
 *(Add your content here...)*  

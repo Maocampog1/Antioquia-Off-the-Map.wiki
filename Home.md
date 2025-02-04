@@ -9,9 +9,28 @@
 
 ## Reports
 
-1. Weekly meetings
+### Weekly Meetings
+- [Weekly 1: 2025‐01‐28](./Weekly_1)
+- [Weekly 2: 2025‐01‐04](./Weekly_2)
+- [Weekly 3: 2025‐02‐11](./Weekly_3)
+- [Weekly 4: 2025‐02‐18](./Weekly_4)
+- [Weekly 5: 2025‐02‐25](./Weekly_5)
+- [Weekly 6: 2025‐03‐04](./Weekly_6)
+- [Weekly 7: 2025‐03‐11](./Weekly_7)
+- [Weekly 8: 2025‐03‐19](./Weekly_8)
+- [Weekly 9: 2025‐03‐26](./Weekly_9)
+- [Weekly 10: 2025‐04‐1](./Weekly_10)
+- [Weekly 11: 2025‐04‐8](./Weekly_11)
+- [Weekly 12: 2025‐04‐15](./Weekly_12)
+- [Weekly 13: 2025‐04‐22](./Weekly_13)
+- [Weekly 14: 2025‐04‐28](./Weekly_14)
+- [Weekly 15: 2025‐05‐13](./Weekly_15)
 
-2. Retrospective
+### Retrospective
+- [Retrospective 1](./Retrospective_1)
+- [Retrospective 2](./Retrospective_2)
+- [Retrospective 3](./Retrospective_3)
+- [Retrospective 4](./Retrospective_4)
 
 ## Activities
 

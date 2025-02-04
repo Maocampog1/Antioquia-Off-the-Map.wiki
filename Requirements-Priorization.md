@@ -4,24 +4,24 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 
 ## Must-Have (M) - Essential Features
 
-1. **Landing Page** – Clear introduction and navigation.
-2. **Municipalities List** – Categorized list of destinations.
-3. **Detailed Municipality Pages** – Information on each location.
-4. **Interactive Maps with Routes** – Show detailed routes and public/private transport options.
-5. **Events Calendar** – Highlight local festivals and events.
-6. **User Reviews & Ratings** – Users should rate and review places.
-7. **User-Generated Content System** – Travelers can upload photos, experiences, and tips.
-8. **Personalized Recommendations** – AI-based suggestions based on user preferences.
-9. **Cost Comparison Tool** – Compare estimated travel and stay expenses.
-10. **Basic SEO Optimization** – Ensure visibility on search engines.
+1. **Landing Page** – Clear introduction and navigation. ✅
+2. **Municipalities List** – Categorized list of destinations. ✅
+3. **Detailed Municipality Pages** – Information on each location. ✅
+4. **Interactive Maps with Routes** – Show detailed routes and public/private transport options. ✅
+5. **Events Calendar** – Highlight local festivals and events. ✅
+6. **User Reviews & Ratings** – Users should rate and review places. ✅
+7. **User-Generated Content System** – Travelers can upload photos, experiences, and tips. ✅
+8. **Personalized Recommendations** – AI-based suggestions based on user preferences. ✅
+9. **Cost Comparison Tool** – Compare estimated travel and stay expenses. ✅
+10. **Basic SEO Optimization** – Ensure visibility on search engines. ✅
 
 ## Should-Have (S) - Important but Not Urgent
 
-11. **Advanced Search System** – Allow filtering by type of tourism, accessibility, cost, etc.
-12. **Accommodation Guide** – Hotels, hostels, and rural accommodations.
-13. **Routes Recommendation System** – Suggest optimal routes for different types of travelers.
-14. **Moderation System** – Prevent spam and inappropriate content.
-15. **Social Media Integration** – Share locations and reviews directly.
+11. **Search System** – Allow filtering by type of tourism, accessibility, cost, etc. ✅
+12. **Accommodation Guide** – Hotels, hostels, and rural accommodations. ✅
+13. **Routes Recommendation System** – Suggest optimal routes for different types of travelers. ✅
+14. **Moderation System** – Prevent spam and inappropriate content. ✅
+15. **Social Media Creation** – Share locations and reviews directly.
 
 ## Could-Have (C) - Useful but Not Critical
 

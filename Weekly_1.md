@@ -9,6 +9,8 @@ We will continue refining our project ideas. Tasks have been assigned, including
 - Uploading the **Product Vision Board**  
 - Conducting research and gathering relevant data  
 - Finalizing the **20 project requirements** and categorizing them using the **MoSCoW** method  
+- Create the Domain Model
+- Work ahead on Deliverable 1
 
 ## Is there an obstacle?
 

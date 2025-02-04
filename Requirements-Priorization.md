@@ -4,7 +4,7 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 
 ## Must-Have (M) - Essential Features
 
-1. **Landing Page** – Clear introduction and navigation. ✅
+1. Búsqueda básica de destinos
 2. **Municipalities List** – Categorized list of destinations. ✅
 3. **Detailed Municipality Pages** – Information on each location. ✅
 4. **Interactive Maps with Routes** – Show detailed routes and public/private transport options. ✅
@@ -14,22 +14,26 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 8. **Personalized Recommendations** – AI-based suggestions based on user preferences. ✅
 9. **Cost Comparison Tool** – Compare estimated travel and stay expenses. ✅
 10. **Basic SEO Optimization** – Ensure visibility on search engines. ✅
+11. **Login & Register System** – Not mandatory but helpful for personalization. ✅
 
 ## Should-Have (S) - Important but Not Urgent
 
-11. **Search System** – Allow filtering by type of tourism, accessibility, cost, etc. ✅
+11. Sistema de promoción de pueblos con menos interacción
+11. **Advanced Search System** – Allow filtering by type of tourism, accessibility, cost, etc. ✅
 12. **Accommodation Guide** – Hotels, hostels, and rural accommodations. ✅
 13. **Routes Recommendation System** – Suggest optimal routes for different types of travelers. ✅
 14. **Moderation System** – Prevent spam and inappropriate content. ✅
 15. **Social Media Creation** – Share the web in other platforms like Instagram or TikTok. ✅
+16. **User Contribution System** – Travelers can suggest new destinations or update information. ✅
+17. Costo de peajes
 
 ## Could-Have (C) - Useful but Not Critical
 
-16. **User Contribution System** – Travelers can suggest new destinations or update information. ✅
 17. **Favorites System** – Save locations for later reference. ✅
 18. **Trip Planner and Itinerary Builder** – Create and save personalized itineraries based on selected destinations, events, and accommodations. ✅
-19. **Login & Register System** – Not mandatory but helpful for personalization. ✅
 20. **Suggestions Form** – Let users request missing features. ✅
+21. Traducción al inglés
+22. Insignias ranking
 
 ## Won’t-Have (W) - Low-Priority or Unnecessary
 

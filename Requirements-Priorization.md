@@ -21,19 +21,19 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 12. **Accommodation Guide** – Hotels, hostels, and rural accommodations. ✅
 13. **Routes Recommendation System** – Suggest optimal routes for different types of travelers. ✅
 14. **Moderation System** – Prevent spam and inappropriate content. ✅
-15. **Social Media Creation** – Share locations and reviews directly.
+15. **Social Media Creation** – Share the web in other platforms like Instagram or TikTok. ✅
 
 ## Could-Have (C) - Useful but Not Critical
 
-16. **User Contribution System** – Travelers can suggest new destinations or update information.
-17. **Favorites System** – Save locations for later reference.
-18. **Trip Planner and Itinerary Builder** – Create and save personalized itineraries based on selected destinations, events, and accommodations.
-19. **Login & Register System** – Not mandatory but helpful for personalization.
-20. **Suggestions Form** – Let users request missing features.
+16. **User Contribution System** – Travelers can suggest new destinations or update information. ✅
+17. **Favorites System** – Save locations for later reference. ✅
+18. **Trip Planner and Itinerary Builder** – Create and save personalized itineraries based on selected destinations, events, and accommodations. ✅
+19. **Login & Register System** – Not mandatory but helpful for personalization. ✅
+20. **Suggestions Form** – Let users request missing features. ✅
 
 ## Won’t-Have (W) - Low-Priority or Unnecessary
 
-21. **Basic API** – Only if necessary for future expansion.
-22. **Contact Us Form** – Might be less relevant if there’s a strong user forum.
-23. **Automated Chatbot** – A later addition if needed.
-24. **Offline Mode** – Offline access to saved locations.
+21. **Basic API** – Only if necessary for future expansion. ✅
+22. **Contact Us Form** – Might be less relevant if there’s a strong user forum. ✅
+23. **Automated Chatbot** – A later addition if needed. ✅
+24. **Offline Mode** – Offline access to saved locations. ✅

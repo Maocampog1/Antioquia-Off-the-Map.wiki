@@ -1,5 +1,3 @@
-# Weekly 1
-
 ## What did you do last week?
 
 This week, we created the **Product Vision Board** and assigned tasks to improve teamwork. Our goal was to ensure a balanced approach to project development.

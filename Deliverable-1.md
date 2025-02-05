@@ -62,7 +62,9 @@ The web application will:
 
 - Offer personalized travel recommendations based on user preferences.
 
-- Highlight local events and festivals through an integrated calendar.*  #### 1.3.3 User Characteristics  
+- Highlight local events and festivals through an integrated calendar. 
+
+#### 1.3.3 User Characteristics  
 Our target users are:
 - Tourists:
 Individuals interested in exploring authentic and lesser-known destinations in Antioquia.

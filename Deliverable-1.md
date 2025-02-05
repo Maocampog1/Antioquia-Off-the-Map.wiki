@@ -42,53 +42,33 @@ The platform aims to promote equitable tourism, support local economies, and ins
 
 ### 1.3 Product Overview  
 #### 1.3.1 Product Perspective  
-"Antioquia Off the Map" is an independent web application designed to centralize tourist information about municipalities in Antioquia. Its goal is to provide an optimized experience for trip planning, without being part of a larger system.
+#### 1.3.1 Product Perspective  
+"Antioquia Off the Map" is a web application designed to centralize information about tourist destinations in Antioquia, focusing on lesser-known municipalities. As a standalone product, it operates independently, relying on modern web browsers for optimal performance and responsive design to ensure accessibility on both desktop and mobile devices.
 
-System Interfaces
+Developed using the Django web framework with Python, the application integrates frontend and backend functionalities seamlessly. It utilizes a relational database (PostgreSQL or MySQL) for efficient data management and incorporates external APIs for interactive maps and geolocation services.
 
-API REST: Communication between the frontend and the backend in Django.
-
-External APIs: Integration with map services for routes and geolocation.
-
-User Interfaces
-
-Responsive Web: Adapted for mobile and desktop devices.
-
-User Panel: Management of accounts, posts, and reviews.
-
-Software Interfaces
-
-Backend: Django for data management.
-
-Database: PostgreSQL or MySQL.
-
-Frontend: HTML, CSS, JavaScript (React or Vue.js).
-
-Communication Interfaces
-
-HTTP/HTTPS: Secure client-server communication.
-
-Memory and Operations
-
-Server: Minimum 4 GB of RAM.
-
-Maintenance: Regular security and performance updates.
-
-Site Requirements
-
-Cloud Hosting: Scalability and security with SSL certificates.*  
+The core functionality of "Antioquia Off the Map" revolves around providing personalized travel recommendations, user-generated content, and real-time information on routes, accommodations, and local events.
 
 #### 1.3.2 Product Functions  
-*(Add your content here...)*  
+The web application will:
 
-#### 1.3.3 User Characteristics  
+- Centralize information about tourist destinations in Antioquia.
+
+- Provide interactive maps with detailed routes.
+
+- Allow users to search for destinations and view detailed municipality pages.
+
+- Enable user-generated content, including reviews, photos, and travel tips.
+
+- Offer personalized travel recommendations based on user preferences.
+
+- Highlight local events and festivals through an integrated calendar.*  #### 1.3.3 User Characteristics  
 Our target users are:
 - Tourists:Individuals interested in exploring authentic and lesser-known destinations in Antioquia.
 Travelers seeking cultural, gastronomic, and natural experiences beyond popular tourist spots like Medellín or Guatapé.
 - Families and Groups: Families or groups of friends looking for rural tourism experiences and safe, family-friendly destinations.
 - Backpackers and Adventure Seekers: Travelers who prefer off-the-beaten-path destinations and are interested in hiking, nature, and local culture.
  
-
 #### 1.3.4 Limitations  
 *(Add your content here...)*  
 

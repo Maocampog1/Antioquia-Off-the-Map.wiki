@@ -136,27 +136,21 @@ While not a fully inclusive platform, the app should prioritize user-friendly de
 
 The following sources provide supporting data and insights for the development of "Antioquia Off the Map":
 
-Secretaría de Turismo Antioquia. (n.d.). Intelligence Tourism System of Antioquia (SITA). Retrieved from [Secretaría de Turismo Antioquia](https://www.turismoantioquia.com/).
-
+Secretaría de Turismo Antioquia. (n.d.). Intelligence Tourism System of Antioquia (SITA). Retrieved from [Secretaría de Turismo Antioquia](https://secretaria.turismoantioquia.travel/wpcontent/uploads/2023/12/1.Preferencias-de-viaje-de-los-turistas-enAntioquia-1.pdf).
 This source provides insights into the current tourism infrastructure and data management systems in Antioquia.
 
-Antioquia Es Mágica. (2023). Well-being - Antioquia es Mágica. Retrieved from [Turismo Antioquia](https://www.antioquiaesmagica.com/).
-
+Antioquia Es Mágica. (2023). Well-being - Antioquia es Mágica. Retrieved from [Turismo Antioquia](https://turismoantioquia.travel/tag/bienestar/).
 A similar platform to our project but with a different focus, offering inspiration for design and functionality.
 
-Viajes Comfama. (2021). Tourism and Ecotourism in Antioquia | Destinations in Antioquia. Retrieved from [Viajes Comfama](https://www.viajescomfama.com/).
-
+Viajes Comfama. (2021). Tourism and Ecotourism in Antioquia | Destinations in Antioquia. Retrieved from [Viajes Comfama](https://www.viajescomfama.com/destinos/antioquia).
 This source highlights popular and lesser-known destinations in Antioquia, providing valuable data for our platform.
 
-Tripadvisor. (n.d.). Tourism Attractions in Antioquia. Retrieved from [Tripadvisor](https://www.tripadvisor.com/).
-
+Tripadvisor. (n.d.). Tourism Attractions in Antioquia. Retrieved from [Tripadvisor](https://www.tripadvisor.co/Attractions-g2437756-Activities-Antioquia_Department.html).
 A well-known platform for tourism reviews and recommendations, offering insights into user preferences and expectations.
 
 User Survey Data. (2023). Independent Survey on Travel Preferences in Antioquia. Conducted via Google Forms.
-
 This survey gathered insights from potential users regarding their travel preferences and challenges when exploring lesser-known destinations in Antioquia. The data played a key role in defining the software requirements. [Survey Link](https://docs.google.com/forms/d/e/1FAIpQLSeG-otfH4Xg_EMV24lSOTRDYiXLcRzfgicI89iL1_br1GX8Kw/viewform?usp=sharing).  
  
-
 ---
 
 ## 3. Specific Requirements  

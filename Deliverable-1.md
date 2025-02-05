@@ -42,7 +42,6 @@ The platform aims to promote equitable tourism, support local economies, and ins
 
 ### 1.3 Product Overview  
 #### 1.3.1 Product Perspective  
-#### 1.3.1 Product Perspective  
 "Antioquia Off the Map" is a web application designed to centralize information about tourist destinations in Antioquia, focusing on lesser-known municipalities. As a standalone product, it operates independently, relying on modern web browsers for optimal performance and responsive design to ensure accessibility on both desktop and mobile devices.
 
 Developed using the Django web framework with Python, the application integrates frontend and backend functionalities seamlessly. It utilizes a relational database (PostgreSQL or MySQL) for efficient data management and incorporates external APIs for interactive maps and geolocation services.
@@ -115,7 +114,21 @@ k.Physical/Mental Considerations
 While not a fully inclusive platform, the app should prioritize user-friendly design to ensure intuitive navigation. Basic accessibility features will help users easily find relevant information and enjoy a seamless experience.
 
 ### 1.4 Definitions  
-
+| **Term**                  | **Definition**                                                                 |
+|---------------------------|-------------------------------------------------------------------------------|
+| **ACK-NACK**              | Acknowledgment (ACK) and Negative Acknowledgment (NACK). Protocols used in data communication to confirm or reject the receipt of data packets. |
+| **API**                   | Application Programming Interface. A set of protocols for integrating software applications. |
+| **Backend**               | The server-side part of the application that handles data processing, storage, and business logic. |
+| **Frontend**              | The client-side part of the application that users interact with directly, including the user interface (UI) and user experience (UX). |
+| **Google Maps**           | A web mapping service developed by Google, used for geolocation, route planning, and interactive maps. |
+| **GPS**                   | Global Positioning System. A satellite-based technology used for geolocation and mapping. |
+| **Municipality**          | A local administrative division in Antioquia, Colombia, with unique cultural, natural, and tourist attractions. |
+| **Scalability**           | The ability of a system or application to handle increased workload or user demand efficiently without compromising performance. |
+| **SEO**                   | Search Engine Optimization. Techniques to improve the platform’s visibility and ranking on search engines like Google. |
+| **UI/UX**                 | User Interface/User Experience. Refers to the design, layout, and usability of the platform, ensuring a smooth and intuitive experience for users. |
+| **User-Generated Content**| Content (e.g., photos, reviews, tips) created and shared by users on the platform, enhancing community engagement and trust. |
+| **XON-XOFF**              | A flow control protocol used in data communication to manage the transmission of data between devices, preventing data overflow. |
+| **Tourism in Antioquia**  | Refers to the activities, services, and infrastructure related to travel and exploration in the department of Antioquia, Colombia, including cultural, natural, and gastronomic attractions. |
 
 ---
 

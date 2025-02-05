@@ -64,10 +64,15 @@ The web application will:
 
 - Highlight local events and festivals through an integrated calendar.*  #### 1.3.3 User Characteristics  
 Our target users are:
-- Tourists:Individuals interested in exploring authentic and lesser-known destinations in Antioquia.
+- Tourists:
+Individuals interested in exploring authentic and lesser-known destinations in Antioquia.
 Travelers seeking cultural, gastronomic, and natural experiences beyond popular tourist spots like Medellín or Guatapé.
-- Families and Groups: Families or groups of friends looking for rural tourism experiences and safe, family-friendly destinations.
-- Backpackers and Adventure Seekers: Travelers who prefer off-the-beaten-path destinations and are interested in hiking, nature, and local culture.
+
+- Families and Groups:
+ Families or groups of friends looking for rural tourism experiences and safe, family-friendly destinations.
+
+- Backpackers and Adventure Seekers:
+ Travelers who prefer off-the-beaten-path destinations and are interested in hiking, nature, and local culture.
  
 #### 1.3.4 Limitations  
 *(Add your content here...)*  

@@ -42,7 +42,7 @@ The platform aims to promote equitable tourism, support local economies, and ins
 
 ### 1.3 Product Overview  
 #### 1.3.1 Product Perspective  
-*"Antioquia Off the Map" is an independent web application designed to centralize tourist information about municipalities in Antioquia. Its goal is to provide an optimized experience for trip planning, without being part of a larger system.
+"Antioquia Off the Map" is an independent web application designed to centralize tourist information about municipalities in Antioquia. Its goal is to provide an optimized experience for trip planning, without being part of a larger system.
 
 System Interfaces
 
@@ -83,7 +83,7 @@ Cloud Hosting: Scalability and security with SSL certificates.*
 
 #### 1.3.3 User Characteristics  
 Our target users are:
-- Tourists: Individuals interested in exploring authentic and lesser-known destinations in Antioquia.
+- Tourists:Individuals interested in exploring authentic and lesser-known destinations in Antioquia.
 Travelers seeking cultural, gastronomic, and natural experiences beyond popular tourist spots like Medellín or Guatapé.
 - Families and Groups: Families or groups of friends looking for rural tourism experiences and safe, family-friendly destinations.
 - Backpackers and Adventure Seekers: Travelers who prefer off-the-beaten-path destinations and are interested in hiking, nature, and local culture.

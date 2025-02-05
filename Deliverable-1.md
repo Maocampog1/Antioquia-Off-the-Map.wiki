@@ -82,7 +82,12 @@ Cloud Hosting: Scalability and security with SSL certificates.*
 *(Add your content here...)*  
 
 #### 1.3.3 User Characteristics  
-*(Add your content here...)*  
+Our target users are:
+- Tourists: Individuals interested in exploring authentic and lesser-known destinations in Antioquia.
+Travelers seeking cultural, gastronomic, and natural experiences beyond popular tourist spots like Medellín or Guatapé.
+- Families and Groups: Families or groups of friends looking for rural tourism experiences and safe, family-friendly destinations.
+- Backpackers and Adventure Seekers: Travelers who prefer off-the-beaten-path destinations and are interested in hiking, nature, and local culture.
+ 
 
 #### 1.3.4 Limitations  
 *(Add your content here...)*  

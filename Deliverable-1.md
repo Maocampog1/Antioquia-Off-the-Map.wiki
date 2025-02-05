@@ -152,7 +152,7 @@ This source highlights popular and lesser-known destinations in Antioquia, provi
 
 A well-known platform for tourism reviews and recommendations, offering insights into user preferences and expectations.
 
-- User Survey Data. (2023). Independent Survey on Travel Preferences in Antioquia. Conducted via Google Forms.
+- User Survey Data. (2025). Independent Survey on Travel Preferences in Antioquia. Conducted via Google Forms.
 This survey gathered insights from potential users regarding their travel preferences and challenges when exploring lesser-known destinations in Antioquia. The data played a key role in defining the software requirements. [Survey Link](https://docs.google.com/forms/d/e/1FAIpQLSeG-otfH4Xg_EMV24lSOTRDYiXLcRzfgicI89iL1_br1GX8Kw/viewform?usp=sharing).  
  
 ---

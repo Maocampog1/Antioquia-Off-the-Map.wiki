@@ -42,7 +42,41 @@ The platform aims to promote equitable tourism, support local economies, and ins
 
 ### 1.3 Product Overview  
 #### 1.3.1 Product Perspective  
-*(Add your content here...)*  
+*"Antioquia Off the Map" is an independent web application designed to centralize tourist information about municipalities in Antioquia. Its goal is to provide an optimized experience for trip planning, without being part of a larger system.
+
+System Interfaces
+
+API REST: Communication between the frontend and the backend in Django.
+
+External APIs: Integration with map services for routes and geolocation.
+
+User Interfaces
+
+Responsive Web: Adapted for mobile and desktop devices.
+
+User Panel: Management of accounts, posts, and reviews.
+
+Software Interfaces
+
+Backend: Django for data management.
+
+Database: PostgreSQL or MySQL.
+
+Frontend: HTML, CSS, JavaScript (React or Vue.js).
+
+Communication Interfaces
+
+HTTP/HTTPS: Secure client-server communication.
+
+Memory and Operations
+
+Server: Minimum 4 GB of RAM.
+
+Maintenance: Regular security and performance updates.
+
+Site Requirements
+
+Cloud Hosting: Scalability and security with SSL certificates.*  
 
 #### 1.3.2 Product Functions  
 *(Add your content here...)*  

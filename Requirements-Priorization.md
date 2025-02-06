@@ -4,28 +4,28 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 
 ## Must-Have (M) - Essential Features
 
-1. **Basic destination search** – Users can search for tourist destinations easily.  
-2. **List of municipalities** – A categorized list of destinations.  
-3. **Detailed municipality pages** – Information on each location, including history, attractions, and local tips.  
-4. **Interactive maps with routes** – Show detailed routes and public/private transportation options.  
-5. **Event calendar** – Highlight festivals and local events with dates and locations.  
-6. **User reviews and ratings** – Allow users to rate and review places they have visited.  
-7. **User-generated content system** – Travelers can upload photos, experiences, and travel tips.  
-8. **Personalized recommendations** – AI-based suggestions based on user preferences and past searches.  
-9. **Cost comparison tool** – Compare estimated travel and accommodation expenses.  
-10. **Basic SEO optimization** – Ensure visibility on search engines to attract more visitors.  
-11. **Login and registration system** – Not mandatory but useful for personalization and user engagement.  
+1. **Basic destination search** – Users can search for tourist destinations easily. **(Sprint 1)**  
+2. **List of municipalities** – A categorized list of destinations.  **(Sprint 1)**
+3. **Detailed municipality pages** – Information on each location, including history, attractions, and local tips.  **(Sprint 1)**
+4. **Interactive maps with routes** – Show detailed routes and public/private transportation options. **(Sprint 2)** 
+5. **Event calendar** – Highlight festivals and local events with dates and locations.  **(Sprint 2)**
+6. **User reviews** – Allow users to review places they have visited. **(Sprint 2)**
+7. **User ratings** - Allow users to rate places they have visited.  **(Sprint 2)**
+8. **User-generated content system** – Travelers can upload photos, experiences, and travel tips. **(Sprint 2)**  
+9. **Personalized recommendations** – AI-based suggestions based on user preferences and past searches. **(Sprint 3)**
+10. **Cost comparison tool** – Compare estimated travel and accommodation expenses.  **(Sprint 3)**
+11. **Login and registration system** – Users should be able to create an account and log in to access personalized features. **(Sprint 1)**  
 
 ## Should-Have (S) - Important but not Urgent
 
-12. **Promotion system for less-visited towns** – Highlight lesser-known municipalities to encourage tourism.  
-13. **Advanced search system** – Allow filtering by type of tourism, accessibility, budget, and more.  
-14. **Accommodation guide** – Provide listings of hotels, hostels, and rural lodgings.  
-15. **Route recommendation system** – Suggest optimal routes for different types of travelers (backpackers, families, luxury travelers, etc.).  
-16. **Moderation system** – Prevent spam, inappropriate content, and misinformation.  
-17. **Social media integration** – Enable sharing the platform on Instagram, TikTok, and other networks.  
-18. **User contribution system** – Travelers can suggest new destinations or update existing information.  
-19. **Toll cost information** – Display toll fees along different travel routes.  
+12. **Promotion system for less-visited towns** – Highlight lesser-known municipalities to encourage tourism. **(Sprint 3)**
+13. **Advanced search system** – Allow filtering by type of tourism, accessibility, budget, and more. **(Sprint 3)**  
+14. **Accommodation guide** – Provide listings of hotels, hostels, and rural lodgings. **(Sprint 3)**
+15. **Route recommendation system** – Suggest optimal routes for different types of travelers (backpackers, families, luxury travelers, etc.). **(Sprint 4)**
+16. **Moderation system** – Prevent spam, inappropriate content, and misinformation. **(Sprint 4)**  
+17. **Social media integration** – Enable sharing the platform on Instagram, TikTok, and other networks. **(Sprint 4)**
+18. **User contribution system** – Travelers can suggest new destinations or update existing information. **(Sprint 4)**
+19. **Toll cost information** – Display toll fees along different travel routes. **(Sprint 3)**  
 
 ## Could-Have (C) - Useful but not Critical
 

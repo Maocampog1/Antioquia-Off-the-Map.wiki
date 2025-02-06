@@ -1,46 +1,18 @@
 # 📌 Domain Model
-## Entities & Their Relationships
-### User
-- A user can create multiple reviews and itineraries.
-- A user can contribute to user-generated content.
-- A user can report inappropriate content (moderation system).
-- A user can save destinations as favorites.
 
-### Destination
-- A destination can have multiple reviews, routes, accommodations, and events.
-- A destination can be recommended to users based on preferences.
-- A destination has a cost estimation (cost comparison tool).
+![Domain Model P1](https://github.com/user-attachments/assets/aa1fda1e-0317-4fc9-aca1-097092aa5c48)
 
-### Route
-- A route belongs to one or more destinations.
-- A route can be recommended based on user preferences.
-- A route contains travel & transport details.
+## Entities 
 
-### Event
-- An event belongs to a destination.
-- Events are displayed in a calendar.
-
-### Accommodation
-- An accommodation belongs to a destination.
-- Accommodations can have different price ranges.
-
-### Review
-- A review is written by a user.
-- A review belongs to a destination, route, or accommodation.
-- A review has a rating (1-5).
-- Reviews can be reported for moderation.
-
-### Itinerary
-- An itinerary is created by a user.
-- An itinerary includes multiple destinations, events, and routes.
-
-### Cost Comparison
-- Cost data is linked to a destination.
-- Users can compare travel and accommodation costs.
-
-### Moderation Report
-- A report is created by a user.
-- A moderator reviews and manages reports.
+- Users
+- Reports
+- Reviews
+- Itineraries
+- Destinations
+- Routes
+- Cost Comparison
+- Accommodations
+- Events
 
 
 ## 📜 Business Rules

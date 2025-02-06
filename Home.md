@@ -40,6 +40,6 @@
 4. [Requirements Priorization](Requirements-Priorization)
 5. Project References
 6. Functional Requirements
-7. Domain Model
+7. [Domain Model](Domain-Model)
 
 

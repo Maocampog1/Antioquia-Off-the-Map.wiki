@@ -1,6 +1,6 @@
 # 📌 Domain Model
 
-![Domain Model P1](https://github.com/user-attachments/assets/2d7d5b01-ef99-45d7-82cd-8f7674d1406d)
+![Domain Model P1](https://github.com/user-attachments/assets/ddb143f6-36d6-4124-8c72-cca1c5d7b4a6)
 
 ## 🧩 Entities 
 
@@ -15,6 +15,17 @@
 - Restaurants
 
 ## 🔄 Relationships
+
+- User-Reports: A user can report innapropiate content.
+- User-Reviews: A user can create multiple reviews.
+
+- Reviews-Destination: A review belongs to a destination, route, restaurant or accommodation. ???
+
+- Destination-Routes: A destination can have multiple routes. 
+- Destination-CostComparison: A destination has a cost estimatiion.
+- Destination-Restaurants: A destination can have multiple routes
+- Destinations-Accommodation: A destination can have multiple routes
+- Destionation-Events: A destination can have multiple routes
 
 ## 📜 Business Rules
 

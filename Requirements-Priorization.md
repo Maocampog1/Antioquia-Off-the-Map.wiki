@@ -4,40 +4,40 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 
 ## Must-Have (M) - Essential Features
 
-1. Búsqueda básica de destinos
-2. **Municipalities List** – Categorized list of destinations. ✅
-3. **Detailed Municipality Pages** – Information on each location. ✅
-4. **Interactive Maps with Routes** – Show detailed routes and public/private transport options. ✅
-5. **Events Calendar** – Highlight local festivals and events. ✅
-6. **User Reviews & Ratings** – Users should rate and review places. ✅
-7. **User-Generated Content System** – Travelers can upload photos, experiences, and tips. ✅
-8. **Personalized Recommendations** – AI-based suggestions based on user preferences. ✅
-9. **Cost Comparison Tool** – Compare estimated travel and stay expenses. ✅
-10. **Basic SEO Optimization** – Ensure visibility on search engines. ✅
-11. **Login & Register System** – Not mandatory but helpful for personalization. ✅
+1. **Basic destination search** – Users can search for tourist destinations easily.  
+2. **List of municipalities** – A categorized list of destinations.  
+3. **Detailed municipality pages** – Information on each location, including history, attractions, and local tips.  
+4. **Interactive maps with routes** – Show detailed routes and public/private transportation options.  
+5. **Event calendar** – Highlight festivals and local events with dates and locations.  
+6. **User reviews and ratings** – Allow users to rate and review places they have visited.  
+7. **User-generated content system** – Travelers can upload photos, experiences, and travel tips.  
+8. **Personalized recommendations** – AI-based suggestions based on user preferences and past searches.  
+9. **Cost comparison tool** – Compare estimated travel and accommodation expenses.  
+10. **Basic SEO optimization** – Ensure visibility on search engines to attract more visitors.  
+11. **Login and registration system** – Not mandatory but useful for personalization and user engagement.  
 
-## Should-Have (S) - Important but Not Urgent
+## Should-Have (S) - Important but not Urgent
 
-11. Sistema de promoción de pueblos con menos interacción
-11. **Advanced Search System** – Allow filtering by type of tourism, accessibility, cost, etc. ✅
-12. **Accommodation Guide** – Hotels, hostels, and rural accommodations. ✅
-13. **Routes Recommendation System** – Suggest optimal routes for different types of travelers. ✅
-14. **Moderation System** – Prevent spam and inappropriate content. ✅
-15. **Social Media Creation** – Share the web in other platforms like Instagram or TikTok. ✅
-16. **User Contribution System** – Travelers can suggest new destinations or update information. ✅
-17. Costo de peajes
+12. **Promotion system for less-visited towns** – Highlight lesser-known municipalities to encourage tourism.  
+13. **Advanced search system** – Allow filtering by type of tourism, accessibility, budget, and more.  
+14. **Accommodation guide** – Provide listings of hotels, hostels, and rural lodgings.  
+15. **Route recommendation system** – Suggest optimal routes for different types of travelers (backpackers, families, luxury travelers, etc.).  
+16. **Moderation system** – Prevent spam, inappropriate content, and misinformation.  
+17. **Social media integration** – Enable sharing the platform on Instagram, TikTok, and other networks.  
+18. **User contribution system** – Travelers can suggest new destinations or update existing information.  
+19. **Toll cost information** – Display toll fees along different travel routes.  
 
-## Could-Have (C) - Useful but Not Critical
+## Could-Have (C) - Useful but not Critical
 
-17. **Favorites System** – Save locations for later reference. ✅
-18. **Trip Planner and Itinerary Builder** – Create and save personalized itineraries based on selected destinations, events, and accommodations. ✅
-20. **Suggestions Form** – Let users request missing features. ✅
-21. Traducción al inglés
-22. Insignias ranking
+20. **Favorites system** – Users can save destinations for future reference.  
+21. **Trip planner and itinerary creator** – Users can create and save personalized travel plans based on destinations, events, and accommodations.  
+22. **Suggestion form** – Allow users to request missing features or provide feedback.  
+23. **English translation** – Offer the option to switch the platform to English for international users.  
+24. **Ranking badges** – Reward system for active users based on contributions, reviews, and interactions.  
 
-## Won’t-Have (W) - Low-Priority or Unnecessary
+## Won’t-Have (W) - Low Priority or Unnecessary
 
-21. **Basic API** – Only if necessary for future expansion. ✅
-22. **Contact Us Form** – Might be less relevant if there’s a strong user forum. ✅
-23. **Automated Chatbot** – A later addition if needed. ✅
-24. **Offline Mode** – Offline access to saved locations. ✅
+25. **Basic API** – Only implemented if required for future expansions.  
+26. **Contact form** – Might be unnecessary if an active user forum exists for support.  
+27. **Automated chatbot** – A potential future addition if user demand justifies it.  
+28. **Offline mode** – Access saved locations without an internet connection.  

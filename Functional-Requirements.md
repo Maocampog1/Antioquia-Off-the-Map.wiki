@@ -32,18 +32,16 @@
 
 17. The system should use a moderation system to prevent spam, inappropriate content, and misinformation. Validation criteria: Inappropriate content must be identified and restricted.
 
-18. The system should be able to enable sharing the platform on Instagram, TikTok, and other networks. Validation criteria: Users must be able to share platform content on social media.
+18. The system should provide the user with the ability to suggest new destinations or update existing information. Validation criteria: User-submitted suggestions must be stored and visible upon approval.
 
-19. The system should provide the user with the ability to suggest new destinations or update existing information. Validation criteria: User-submitted suggestions must be stored and visible upon approval.
+19. The system should provide the user with the ability to view toll fees along different travel routes. Validation criteria: Toll costs must be accurately displayed on relevant routes.
 
-20. The system should provide the user with the ability to view toll fees along different travel routes. Validation criteria: Toll costs must be accurately displayed on relevant routes.
+20. The system could provide the user with the ability to save destinations for future reference. Validation criteria: Saved destinations must be accessible in the user’s profile.
 
-21. The system could provide the user with the ability to save destinations for future reference. Validation criteria: Saved destinations must be accessible in the user’s profile.
+21. The system could provide the user with the ability to create and save personalized travel plans based on destinations, events, and accommodations. Validation criteria: Users must be able to create, edit, and access saved itineraries.
 
-22. The system could provide the user with the ability to create and save personalized travel plans based on destinations, events, and accommodations. Validation criteria: Users must be able to create, edit, and access saved itineraries.
+22. The system could provide the user with the ability to submit requests for missing features or provide feedback. Validation criteria: Submitted suggestions must be stored and accessible for review.
 
-23. The system could provide the user with the ability to submit requests for missing features or provide feedback. Validation criteria: Submitted suggestions must be stored and accessible for review.
+23. The system could provide the user with the ability to switch the platform to English for international users. Validation criteria: The platform’s content must be fully translated when the language is changed.
 
-24. The system could provide the user with the ability to switch the platform to English for international users. Validation criteria: The platform’s content must be fully translated when the language is changed.
-
-25. The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. Validation criteria: Users must receive badges based on predefined engagement criteria.
+24. The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. Validation criteria: Users must receive badges based on predefined engagement criteria.

@@ -8,7 +8,7 @@
 
 5. The system shall provide the user with the ability to view a calendar of events where the main festivals of the municipality can be seen. Validation criteria: The appropriate festivities must appear on the calendar. FR05
 
-6. The system shall provide the user with the ability to leave a review of their experiences in a municipality. Validation criteria: The user must be able to submit a review.FR06
+6. The system shall provide the user with the ability to leave a review of their experiences in a municipality. Validation criteria: The user must be able to submit a review. FR06
 
 7. The system shall provide the user with the ability to rate the municipalities they have visited. Validation criteria: The user must be able to submit a rating.FR07
 

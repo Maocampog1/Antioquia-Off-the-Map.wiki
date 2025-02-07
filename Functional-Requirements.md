@@ -1,4 +1,3 @@
-```markdown
 1. The system shall provide the user with the ability to search for the municipality of their choice. Validation criteria: The municipality must be displayed.
 
 2. If the user enters the list site, the system shall provide them with the ability to see a municipality list. Validation criteria: The list must be displayed after the user enters.
@@ -15,7 +14,7 @@
 
 8. The system shall provide the user with the ability to upload photos, experiences, and travel tips. Validation criteria: The content must be successfully uploaded.
 
-9. 
+9.
 
 10. The system shall provide the user with the ability to compare costs between accommodations. Validation criteria: The cost comparison must be displayed correctly.
 
@@ -48,4 +47,3 @@
 24. The system could provide the user with the ability to switch the platform to English for international users. Validation criteria: The platform’s content must be fully translated when the language is changed.
 
 25. The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. Validation criteria: Users must receive badges based on predefined engagement criteria.
-```

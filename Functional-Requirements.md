@@ -12,7 +12,7 @@
 
 (FR07) 7. The system shall provide the user with the ability to rate the municipalities they have visited. Validation criteria: The user must be able to submit a rating.
 
-(FR08) 8. The system shall provide the user with the ability to upload photos, experiences, and travel tips. Validation criteria: The content must be successfully uploaded. 
+(FR08) 8. The system shall provide the user with the ability to upload the photos, experiences, and travel tips available. Validation criteria: The content must be successfully uploaded. 
 
 (FR09) 9. The system shall show the user an IA based suggestions based on user preferences and past searches; Validation criteria: The suggestions are coherent. 
 

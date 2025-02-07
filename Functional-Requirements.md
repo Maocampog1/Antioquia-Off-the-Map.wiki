@@ -1,8 +1,8 @@
 (FR01) 1. The system shall provide the user with the ability to search for the municipality of their choice. Validation criteria: The municipality must be displayed. 
 
-(FR02) 2. If the user enters the list site, the system shall provide them with the ability to see a municipality list. Validation criteria: The list must be displayed after the user enters. 
+(FR02) 2. If the user enters then the list site, the system shall provide them with the ability to see a municipality list. Validation criteria: The list must be displayed after the user enters. 
 
-(FR03) 3. If the user enters the municipality page, the system shall provide them with the ability to see detailed information about the location. Validation criteria: The information must be valid and consistent. 
+(FR03) 3. If the user enters the municipality page then the system shall provide them with the ability to see detailed information about the location. Validation criteria: The information must be valid and consistent. 
 
 (FR04) 4. The system shall provide the user with the ability to access an interactive map with routes and public transportation. Validation criteria: The user must be able to interact with the map. 
 

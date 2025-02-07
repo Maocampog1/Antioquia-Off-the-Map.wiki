@@ -4,7 +4,7 @@
 
 3. If the user enters the municipality page, the system shall provide them with the ability to see detailed information about the location. Validation criteria: The information must be valid and consistent.
 
-4. The system shall provide the user with the ability to access an interactive map with routes and public transportation. Validation criteria: The user must be able to interact with the map. (?)
+4. The system shall provide the user with the ability to access an interactive map with routes and public transportation. Validation criteria: The user must be able to interact with the map.
 
 5. The system shall provide the user with the ability to view a calendar of events where the main festivals of the municipality can be seen. Validation criteria: The appropriate festivities must appear on the calendar.
 

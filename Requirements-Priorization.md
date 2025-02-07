@@ -25,7 +25,7 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 16. **Route recommendation system** – Suggest optimal routes for different types of travelers (backpackers, families, luxury travelers, etc.). **(Sprint 4)**
 17. **Moderation system** – Prevent spam, inappropriate content, and misinformation. **(Sprint 4)**  
 18. **User contribution system** – Travelers can suggest new destinations or update existing information. **(Sprint 4)**
-19. **Toll cost information** – Display toll fees along different travel routes. **(Sprint 3)**  
+19. **Toll cost information** – Display toll fees along different travel routes. **(Sprint 4)**  
 
 ## Could-Have (C) - Useful but not Critical
 

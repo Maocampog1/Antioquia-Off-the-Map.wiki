@@ -39,7 +39,7 @@
 3. [Information Gathering](Information-Gathering)
 4. [Requirements Priorization](Requirements-Priorization)
 5. [Project References](Project-References)
-6. Functional Requirements
+6. [Functional Requirements](Functional Requirements)
 7. [Domain Model](Domain-Model)
 
 

@@ -30,7 +30,7 @@
 
 16. The system should provide the user with the ability to see routes for different types of travelers (e.g., backpackers, families, luxury travelers). Validation criteria: The routes must be displayed based on the user’s selection.
 
-17. The system should provide a moderation system to prevent spam, inappropriate content, and misinformation. Validation criteria: Inappropriate content must be identified and restricted.
+17. The system should use a moderation system to prevent spam, inappropriate content, and misinformation. Validation criteria: Inappropriate content must be identified and restricted.
 
 18. The system should be able to enable sharing the platform on Instagram, TikTok, and other networks. Validation criteria: Users must be able to share platform content on social media.
 

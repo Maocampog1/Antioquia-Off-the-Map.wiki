@@ -24,21 +24,20 @@ We used the **MoSCoW method** to categorizes the requirements into four levels o
 15. **Accommodation guide** – Provide listings of hotels, hostels, and rural lodgings. **(Sprint 3)**
 16. **Route recommendation system** – Suggest optimal routes for different types of travelers (backpackers, families, luxury travelers, etc.). **(Sprint 4)**
 17. **Moderation system** – Prevent spam, inappropriate content, and misinformation. **(Sprint 4)**  
-18. **Social media integration** – Enable sharing the platform on Instagram, TikTok, and other networks. **(Sprint 4)**
-19. **User contribution system** – Travelers can suggest new destinations or update existing information. **(Sprint 4)**
-20. **Toll cost information** – Display toll fees along different travel routes. **(Sprint 3)**  
+18. **User contribution system** – Travelers can suggest new destinations or update existing information. **(Sprint 4)**
+19. **Toll cost information** – Display toll fees along different travel routes. **(Sprint 3)**  
 
 ## Could-Have (C) - Useful but not Critical
 
-21. **Favorites system** – Users can save destinations for future reference.  
-22. **Trip planner and itinerary creator** – Users can create and save personalized travel plans based on destinations, events, and accommodations.  
-23. **Suggestion form** – Allow users to request missing features or provide feedback.  
-24. **English translation** – Offer the option to switch the platform to English for international users.  
-25. **Ranking badges** – Reward system for active users based on contributions, reviews, and interactions.  
+20. **Favorites system** – Users can save destinations for future reference.  
+21. **Trip planner and itinerary creator** – Users can create and save personalized travel plans based on destinations, events, and accommodations.  
+22. **Suggestion form** – Allow users to request missing features or provide feedback.  
+23. **English translation** – Offer the option to switch the platform to English for international users.  
+24. **Ranking badges** – Reward system for active users based on contributions, reviews, and interactions.  
 
 ## Won’t-Have (W) - Low Priority or Unnecessary
 
-26. **Basic API** – Only implemented if required for future expansions.  
-27. **Contact form** – Might be unnecessary if an active user forum exists for support.  
-28. **Automated chatbot** – A potential future addition if user demand justifies it.  
-29. **Offline mode** – Access saved locations without an internet connection.  
+25. **Basic API** – Only implemented if required for future expansions.  
+26. **Contact form** – Might be unnecessary if an active user forum exists for support.  
+27. **Automated chatbot** – A potential future addition if user demand justifies it.  
+28. **Offline mode** – Access saved locations without an internet connection.  

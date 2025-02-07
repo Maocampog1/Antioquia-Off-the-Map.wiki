@@ -25,9 +25,11 @@ Additionally, while researching existing solutions, I discovered that the Govern
 
 # Camilo Salazar  
 ## What did you do last week?  
+Last week I worked on making the product vision board and making the introduction of the derivable 1.
 ## What will you do this week?  
+This week I will start rewriting the requirments with the structure needed, also I will configure all that is needed to connect the git with my computer and the proyect.
 ## Is there an obstacle?  
-
+I think the biggest challenge was finding the right way to write the requirments as needed
 
 
 

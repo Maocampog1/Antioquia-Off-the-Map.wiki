@@ -29,4 +29,4 @@ j
 
 15. If the user enters the municipality page, The system should provide him/her with the ability to see a list of hotels, hostels, and rural lodgings; Verification criteria: The list is shown in the municipality page.
 
-16. The system should provide the user with the ability to see a list of routes for different types of people (backpackers, families, luxury travelers, etc)
+16. The system should provide the user with the ability to see routes for different types of people (backpackers, families, luxury travelers, etc); Validation criteria: The routes are shown depending their choice.

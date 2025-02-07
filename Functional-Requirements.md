@@ -26,7 +26,7 @@
 
 (FR14) 14. The system should provide the user with the ability to apply filters to search for their preferences. Validation criteria: The filters must be adjustable, and the search results must be consistent. 
 
-(FR15) 15. If the user enters the municipality page, the system should provide them with the ability to see a list of information and links to hotels, hostels, and rural lodgings. Validation criteria: The list must be displayed on the municipality page. 
+(FR15) 15. If the user enters the municipality page then the system should provide them with the ability to see a list of information and links to hotels, hostels, and rural lodgings. Validation criteria: The list must be displayed on the municipality page. 
 
 (FR16) 16. The system should provide the user with the ability to see routes for different types of travelers (e.g., backpackers, families, luxury travelers). Validation criteria: The routes must be displayed based on the user’s selection. 
 

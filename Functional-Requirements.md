@@ -1,4 +1,4 @@
-j
+
 1. The system shall provide the user with the ability to search the municipality of their choice; Validation criteria: the municipality must be shown.
 
 2. If the user enter the list site, the system shall provide him/her with the ability to see a municipality list; Validation criteria: the list must be shown after the user enters.

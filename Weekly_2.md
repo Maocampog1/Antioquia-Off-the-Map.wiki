@@ -1,4 +1,4 @@
-##Maria Alejandra Ocampo  
+## Maria Alejandra Ocampo  
 # What did I do last week?
 Last week, I worked on creating the Product Vision Board and helped assign tasks to improve teamwork. My focus was on ensuring that we had a structured and balanced approach to project development.
 
@@ -13,7 +13,7 @@ This week, I will continue refining our project ideas and working on my assigned
 One of the main challenges has been finding a specific day when everyone can meet. To solve this, we agreed to hold meetings on Tuesdays.
 Additionally, while researching existing solutions, I discovered that the Government of Antioquia already has a platform similar to what we envisioned. Instead of seeing this as a setback, I saw it as an opportunity: this insight helped us design a survey to collect valuable data, better define our project’s real-world impact, and clarify the necessary requirements.
 
-##Juan Esteban Alzate  
+## Juan Esteban Alzate  
 # What did you do last week?  
 # What will you do this week?  
 # Is there an obstacle?  

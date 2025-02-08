@@ -136,11 +136,11 @@ While not a fully inclusive platform, the app should prioritize user-friendly de
 
 The following sources provide supporting data and insights for the development of "Antioquia Off the Map":
 
-- Secretaría de Turismo Antioquia. (n.d.). Intelligence Tourism System of Antioquia (SITA). Retrieved from [Secretaría de Turismo Antioquia](https://secretaria.turismoantioquia.travel/wpcontent/uploads/2023/12/1.Preferencias-de-viaje-de-los-turistas-enAntioquia-1.pdf).
+- Secretaría de Turismo Antioquia. (n.d.). Intelligence Tourism System of Antioquia (SITA). Retrieved from [Secretaría de Turismo Antioquia](https://secretaria.turismoantioquia.travel/wp-content/uploads/2023/12/1.Preferencias-de-viaje-de-los-turistas-en-Antioquia-1.pdf).
 
 This source provides insights into the current tourism infrastructure and data management systems in Antioquia.
 
-- Antioquia Es Mágica. (2023). Well-being - Antioquia es Mágica. Retrieved from [Turismo Antioquia](https://turismoantioquia.travel/tag/bienestar/).
+- Antioquia Es Mágica. (2023). Well-being - Antioquia es Mágica. Retrieved from [Turismo Antioquia](https://turismoantioquia.travel/).
 
 A similar platform to our project but with a different focus, offering inspiration for design and functionality.
 

@@ -13,15 +13,25 @@ This week, I will continue refining our project ideas and working on my assigned
 One of the main challenges has been finding a specific day when everyone can meet. To solve this, we agreed to hold meetings on Tuesdays.
 Additionally, while researching existing solutions, I discovered that the Government of Antioquia already has a platform similar to what we envisioned. Instead of seeing this as a setback, I saw it as an opportunity: this insight helped us design a survey to collect valuable data, better define our project’s real-world impact, and clarify the necessary requirements.
 
-# Juan Esteban Alzate  
-## What did you do last week?  
-## What will you do this week?  
-## Is there an obstacle?  
+# Juan Esteban Alzate
+## What did you do last week?
+Last week, we chose the project we’re going to develop and divided the tasks so that each of us could make progress on the first project deliverable.
 
-# Santiago Gomez  
-## What did you do last week?  
-## What will you do this week?  
-## Is there an obstacle?   
+## What will you do this week?
+This week, my teammate Santiago and I will create an SQL database to define the necessary tables for our project. This will help us build the domain model.
+
+## Is there an obstacle?
+Right now, our main challenge is defining the requirements. We have a lot of great ideas, but we’re a bit worried that some might be too ambitious or difficult to implement. Since the domain model depends on these requirements, we need to make sure we choose feasible ones that we can effectively translate into objects for our project.
+
+# Santiago Gomez
+## What did you do last week?
+Last week, we clarified our project idea with the professor. I also set up a Planner board in Teams to organize our tasks. This week, Juanes and I will work on developing the domain model and gathering more information about the project.
+
+## What will you do this week?
+Once the domain model is ready, I’ll upload it to our project wiki. I also need to assign new tasks and complete any pending ones. Additionally, I’ll help define some requirements using the MoSCoW method.
+
+## Is there an obstacle?
+One challenge we faced was that the place we chose for our weekly meeting wasn’t ideal. It was too far, and by the time we got there, we were exhausted, which made it harder to focus and be productive. But no worries—we’ve already picked a better spot for next time 
 
 # Camilo Salazar  
 ## What did you do last week?  

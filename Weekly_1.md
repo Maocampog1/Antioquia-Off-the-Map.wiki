@@ -11,8 +11,11 @@ Choosing the project was challenging because my teammates had great ideas. In th
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
-## What will you do this week?  
+Actually we simply had the discussion about the project to carry out, each one did in the meeting exposed their ideas and at the end we did a vote to choose the best and won the Antioquia-Off-The-Map of my partner Maria Alejandra.
+## What will you do this week? 
+A colleague suggested to keep track and use a platform to assign tasks and keep better track of everything, as was the microsoft planner, then we were assigned to each one to start researching on the least visited destinations. 
 ## Is there an obstacle?  
+Maybe it is that we are all very raw doing projects as elaborate as these and maybe it is an obstacle to organize our schedules well and dedicate the hours that this project deserves.
 
 # Santiago Gomez  
 ## What did you do last week?  

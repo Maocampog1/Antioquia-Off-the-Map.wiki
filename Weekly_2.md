@@ -18,10 +18,12 @@ Additionally, while researching existing solutions, I discovered that the Govern
 Last week, we chose the project we’re going to develop and divided the tasks so that each of us could make progress on the first project deliverable.
 
 ## What will you do this week?
-This week, my teammate Santiago and I will create an SQL database to define the necessary tables for our project. This will help us build the domain model.
+At the beginning of the week we all shared a survey of Antioquia and its touristic places to evaluate which were the most and least visited and to see the suggestions that people left us for the creation of our website.
+
+This week, my partner Santiago and I will create a SQL database to define the tables needed for our project. This will help us build the domain model.
 
 ## Is there an obstacle?
-Right now, our main challenge is defining the requirements. We have a lot of great ideas, but we’re a bit worried that some might be too ambitious or difficult to implement. Since the domain model depends on these requirements, we need to make sure we choose feasible ones that we can effectively translate into objects for our project.
+Right now, our main challenge is to define the requirements. We have a lot of great ideas, but we're a little concerned that some of them are too ambitious or difficult to implement. Since the domain model depends on these requirements, we need to make sure we choose ones that are feasible and that we can effectively develop into objects for our project and meet all the proposed.
 
 # Santiago Gomez
 ## What did you do last week?

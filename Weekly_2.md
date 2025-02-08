@@ -20,6 +20,8 @@ Last week, we chose the project we’re going to develop and divided the tasks s
 ## What will you do this week?
 At the beginning of the week we all shared a survey of Antioquia and its touristic places to evaluate which were the most and least visited and to see the suggestions that people left us for the creation of our website.
 
+We discuss the categorization of requirements and organize them according to the MosCow method.
+
 This week, my partner Santiago and I will create a SQL database to define the tables needed for our project. This will help us build the domain model.
 
 ## Is there an obstacle?

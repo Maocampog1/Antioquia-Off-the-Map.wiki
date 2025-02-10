@@ -244,7 +244,15 @@ This survey gathered insights from potential users regarding their travel prefer
 
 
 ### 3.5 Logical Database Requirements  
-*(Add your content here...)*  
+
+| **Code**  | **Complete Requirement** | **Types of Information Used** | **Frequency of Use** | **Access Capabilities** | **Data Entities and Relationships** | **Integrity Constraints** |
+|-----------|--------------------------|------------------------------|----------------------|------------------------|--------------------------------------|---------------------------|
+| **LDR01** | The system shall store user account information, allowing authentication via email and password. | Name, Email, Password (String) | High for reads (logins); medium for writes (registrations and profile updates) | Users can create and manage their accounts; Admins have full access | **User (Entity)** | Email must be unique; Password stored securely (hashed) |
+| **LDR02** | The system shall store and manage user-generated content, including reviews, ratings, and uploaded images. | Review Text (String), Rating (Integer), Image URL (String) | High for reads (viewing content); medium for writes (submitting content) | Users can submit and view content; Admins can moderate | **Review (Entity)** related to **User** and **Municipality** | Ratings must be between 1 and 5; Images must not exceed 5MB |
+| **LDR03** | The system shall store and manage municipality details, including historical and cultural information. | Municipality Name (String), Description (Text), Coordinates (Float) | High for reads (users exploring destinations); low for writes (occasional updates) | Users can read information; Admins can update | **Municipality (Entity)** related to **Category** and **Event** | Municipality names must be unique |
+| **LDR04** | The system shall log user interactions with the route recommendation system to optimize suggestions. | User ID (Integer), Selected Route (String), Timestamp (DateTime) | High for writes (every interaction logged); medium for reads (analytics and recommendations) | Users access routes; System processes interactions for recommendations | **User-Route Interaction (Entity)** related to **User** and **Route** | User IDs must exist in the database; Timestamps must be in UTC format |
+| **LDR05** | The system shall store upcoming events and festivals for each municipality. | Event Name (String), Date (Date), Location (String) | High for reads (event searches); low for writes (event additions) | Users can view events; Admins can manage events | **Event (Entity)** related to **Municipality** | Event dates cannot be in the past when adding new records |
+
 
 ### 3.6 Design Constraints  
 *(Add your content here...)*  

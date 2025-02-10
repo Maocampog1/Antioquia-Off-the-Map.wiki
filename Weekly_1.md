@@ -23,6 +23,9 @@ Maybe it is that we are all very raw doing projects as elaborate as these and ma
 ## Is there an obstacle?   
 
 # Camilo Salazar  
-## What did you do last week?  
+## What did you do last week? 
+I searched for two possible proyects and made the product vision board of both.
 ## What will you do this week?  
+This week i will give some requirements for the proyect
 ## Is there an obstacle?  
+finding a suitable project, because all of what i thought wasn't really a project for a web site.

@@ -235,18 +235,14 @@ This survey gathered insights from potential users regarding their travel prefer
 ### 3.4 Performance Requirements  
 <html>
 <body>
-<!--StartFragment--><h3><strong>3.4 Performance Requirements</strong></h3>
+<!--StartFragment-->
 Code | Requirement | Definition
 -- | -- | --
-PR001 | Concurrent Users Support | The system shall support up to 500 concurrent users without performance degradation. This ensures a stable and responsive platform under normal and peak usage scenarios.
-PR002 | Search Response Time | The system shall return search results for a municipality within 1.5 seconds under normal load conditions. This guarantees a smooth and efficient user experience when searching for destinations.
-PR003 | Data Storage Capacity | The platform shall handle up to 10,000 user reviews and 50,000 ratings without impacting performance. This ensures scalability for user-generated content.
-PR004 | Image Upload Performance | The system shall process and store images up to 5 MB within 3 seconds in the user-generated content section. This ensures a seamless experience when uploading travel photos.
-PR005 | Route and Toll Data Loading | The system shall load route information, including toll costs, within 2 seconds after a user selects a destination. This ensures quick access to travel cost estimates.
 
-<!--EndFragment-->
+
+</tbody><!--EndFragment-->
 </body>
-</html>  
+</html> 
 
 ### 3.5 Logical Database Requirements  
 *(Add your content here...)*  

@@ -158,7 +158,7 @@ This survey gathered insights from potential users regarding their travel prefer
 ---
 
 ## 3. Specific Requirements  
-# External Interfaces - Antioquia Off The Map
+### 3.1 External Interfaces 
 
 | **Item Name**                                | **Purpose Description**                                     | **Source of Input or Destination of Output**                    | **Valid Range, Accuracy, and/or Tolerance**      | **Units of Measure**    | **Response Time**             | **Relationships with Other Inputs/Outputs**               | **Screen Formats/Organization**            | **Window Formats/Organization** | **Data Formats** | **Command Formats**  | **Confirmation Messages**                          |
 |----------------------------------------------|------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|-------------------------|--------------------------------|-----------------------------------------------------------|-------------------------------------------|---------------------------------|-----------------|----------------------|---------------------------------------------------|

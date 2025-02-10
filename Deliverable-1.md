@@ -255,7 +255,17 @@ This survey gathered insights from potential users regarding their travel prefer
 
 
 ### 3.6 Design Constraints  
-*(Add your content here...)*  
+
+| **Code**  | **Requirement** | **Definition** |
+|-----------|---------------|---------------|
+| **DC001** | **Technology Stack Specification** | The system must be developed using **Django** as the main web framework and **Python** as the primary programming language. This ensures compatibility with the backend architecture and provides a structured development environment. |
+| **DC002** | **Web Accessibility Standards** | The system's user interface must comply with **Web Content Accessibility Guidelines (WCAG) 2.1 AA** to ensure accessibility for users with disabilities, enhancing usability for a broader audience. |
+| **DC003** | **Mobile Responsiveness** | The system design must be **fully responsive**, adapting seamlessly to different screen sizes and orientations, including mobile devices, tablets, and desktops. |
+| **DC004** | **Data Security and Privacy Compliance** | The system must comply with **GDPR and local data protection regulations**, ensuring that user data is securely stored, processed, and transmitted. This includes encryption of sensitive data and secure authentication mechanisms. |
+| **DC005** | **Cloud-Based Hosting Requirement** | The system must be hosted on a **cloud-based infrastructure**, ensuring scalability, reliability, and availability. Cloud service providers such as AWS, Google Cloud, or Azure may be used based on project requirements. |
+| **DC006** | **Database Schema Standardization** | The system’s database structure must follow a **standardized schema** that supports scalability, efficiency, and data integrity. This includes defining proper data types, indexing strategies, and table relationships. |
+| **DC007** | **Third-Party Service Integration Limitation** | The system must **minimize reliance on third-party APIs** unless necessary for critical features. If external services are used, they must comply with security and performance standards. |
+
 
 ---
 

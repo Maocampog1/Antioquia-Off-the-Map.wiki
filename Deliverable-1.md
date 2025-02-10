@@ -222,7 +222,15 @@ This survey gathered insights from potential users regarding their travel prefer
 (FR24) 24. The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. Validation criteria: Users must receive badges based on predefined engagement criteria. 
 
 ### 3.3 Usability Requirements  
-*(Add your content here...)*  
+### 3.3 Usability Requirements
+
+| **ID**   | **Requirement**                                                                               | **Validation Criteria**                                                                     |
+| -------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **UR01** | The system must have a simple and intuitive design.                                         | Users should be able to navigate the platform easily without prior instructions.          |
+| **UR02** | The system must use visually appealing images and a pleasant color palette.                | The platform should include high-quality images and a well-chosen color combination.      |
+| **UR03** | The system must allow users to find what they need in just a few clicks.                   | Key functions (search, destinations, reviews) should be accessible within a few clicks.  |
+| **UR04** | The system must provide clear and readable typography.                                      | The text should be easy to read to ensure a comfortable user experience.                 |
+| **UR05** | The system must provide clear feedback when something is right or wrong.                   | Buttons, forms, and actions should provide immediate confirmation or error messages.     |
 
 ### 3.4 Performance Requirements  
 *(Add your content here...)*  

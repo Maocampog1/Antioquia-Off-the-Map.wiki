@@ -249,4 +249,8 @@ This survey gathered insights from potential users regarding their travel prefer
 ---
 
 ## 5. Project Management  
-*(Add your content here...)*  
+
+- [Weekly 1: 2025‐01‐28](./Weekly_1)
+- [Weekly 2: 2025‐01‐04](./Weekly_2)
+- [Weekly 3: 2025‐02‐11](./Weekly_3)
+- [Retrospective 1](./Retrospective_1) 

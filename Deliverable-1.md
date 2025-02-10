@@ -172,10 +172,8 @@ This survey gathered insights from potential users regarding their travel prefer
 | **Content Moderation Interface**            | Reviews and removes inappropriate content                    | Input from moderation system; output to database           | Validated text, images, and links                | Text, images            | Background processing          | Related to reviews and community forums              | Reports section and moderated content      | Integrated into admin panel      | JSON            | HTTP POST request    | "Content moderated successfully" (Optional)    |
 | **Favorites and Wishlist Interface**        | Allows users to save destinations for future reference       | User input; stored in database                             | List of destinations selected by the user       | Text, images            | Real-time                      | Related to detailed information and itinerary generation | Favorites section in user profile         | Personal profile page            | JSON, SQL       | HTTP POST request    | "Destination saved to favorites" (Optional)    |
 
-This document describes the main external interfaces that will enable user interaction with the platform, ensuring accuracy and accessibility of the presented information.
-
 ### 3.2 Functions  
-*(FR01)* 1. The system shall provide the user with the ability to search for the municipality of their choice. Validation criteria: The municipality must be displayed. 
+(FR01) 1. The system shall provide the user with the ability to search for the municipality of their choice. Validation criteria: The municipality must be displayed. 
 
 (FR02) 2. If the user enters then the list site, the system shall provide them with the ability to see a municipality list. Validation criteria: The list must be displayed after the user enters. 
 
@@ -222,7 +220,6 @@ This document describes the main external interfaces that will enable user inter
 (FR23) 23. The system could provide the user with the ability to switch the platform to English for international users. Validation criteria: The platform’s content must be fully translated when the language is changed. 
 
 (FR24) 24. The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. Validation criteria: Users must receive badges based on predefined engagement criteria. 
-
 
 ### 3.3 Usability Requirements  
 *(Add your content here...)*  

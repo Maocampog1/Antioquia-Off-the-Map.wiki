@@ -8,19 +8,19 @@
 
 (FR05) 5. The system shall provide the user with the ability to view a calendar of events where the main festivals of the municipality can be seen. Validation criteria: The appropriate festivities must appear on the calendar. 
 
-(FR06) 6. The system shall provide the user with the ability to leave a review of their experiences in a municipality. Validation criteria: The user must be able to submit a review. 
+(FR06) 6. The system should provide the user with the ability to leave a review of their experiences in a municipality. Validation criteria: The user must be able to submit a review. 
 
-(FR07) 7. The system shall provide the user with the ability to rate the municipalities they have visited. Validation criteria: The user must be able to submit a rating.
+(FR07) 7. The system should provide the user with the ability to rate the municipalities they have visited. Validation criteria: The user must be able to submit a rating.
 
-(FR08) 8. The system shall provide the user with the ability to upload the photos, experiences, and travel tips available. Validation criteria: The content must be successfully uploaded. 
+(FR08) 8. The system should provide the user with the ability to upload the photos, experiences, and travel tips available. Validation criteria: The content must be successfully uploaded. 
 
-(FR09) 9. The system shall show the user an IA based suggestions based on user preferences and past searches; Validation criteria: The suggestions are coherent. 
+(FR09) 9. The system should show the user an IA based suggestions based on user preferences and past searches; Validation criteria: The suggestions are coherent. 
 
 (FR10) 10. The system shall provide the user with the ability to compare costs between accommodations. Validation criteria: The cost comparison must be displayed correctly. 
 
-(FR11) 11. The system shall provide the user with the ability to create an account and log in to access personalized features. Validation criteria: The user must be able to register, log in, and log out. 
+(FR11) 11. The system should provide the user with the ability to create an account and log in to access personalized features. Validation criteria: The user must be able to register, log in, and log out. 
 
-(FR12) 12. The system shall provide the user with the ability to register an account to access the web page. Validation criteria: The registration data must be stored correctly. 
+(FR12) 12. The system should provide the user with the ability to register an account to access the web page. Validation criteria: The registration data must be stored correctly. 
 
 (FR13) 13. The system should show the less searched municipalities. Validation criteria: These municipalities must be displayed on the landing page. 
 

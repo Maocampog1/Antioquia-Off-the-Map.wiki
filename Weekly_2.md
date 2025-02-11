@@ -29,10 +29,10 @@ Right now, our main challenge is to define the requirements. We have a lot of gr
 
 # Santiago Gomez
 ## What did you do last week?
-Last week, we clarified our project idea with the professor. I also set up a Planner board in Teams to organize our tasks. This week, Juanes and I will work on developing the domain model and gathering more information about the project.
+Last week, we clarified our project idea with the professor. I also set up a Planner board in Teams to organize our tasks. This week, Juanes and I worked on developing the domain model and gathering more information about the project.
 
 ## What will you do this week?
-Once the domain model is ready, I’ll upload it to our project wiki. I also need to assign new tasks and complete any pending ones. Additionally, I’ll help define some requirements using the MoSCoW method.
+Once the domain model is ready, I’ll upload it to our project wiki. I also need to assign new tasks and complete any pending ones, like setting up the project code, assign the role of each member or initialize the mockup. Additionally, I’ll help define some requirements using the MoSCoW method.
 
 ## Is there an obstacle?
 One challenge we faced was that the place we chose for our weekly meeting wasn’t ideal. It was too far, and by the time we got there, we were exhausted, which made it harder to focus and be productive. But no worries—we’ve already picked a better spot for next time 

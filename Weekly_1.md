@@ -19,8 +19,16 @@ Maybe it is that we are all very raw doing projects as elaborate as these and ma
 
 # Santiago Gomez  
 ## What did you do last week?  
+
+I proposed a project along with its viability and product vision board. After every teammate presented their project proposals, we selected the Maria proposal, Antioquia Off The Map as the chosen project. I set up the GitHub wiki and started adding the information we had at that time.
+
 ## What will you do this week?  
+
+I will start with requirements prioritization, finish the product vision board, and, together with my partner Juanes, work on the domain model of the app.
+
 ## Is there an obstacle?   
+
+Due to our different schedules, it was difficult for us to agree on a time for our weekly meetings, but we finally set the meeting for every Tuesday.
 
 # Camilo Salazar  
 ## What did you do last week? 

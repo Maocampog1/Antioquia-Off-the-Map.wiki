@@ -33,6 +33,6 @@ At the beginning of the semester, managing time and balancing it with other cour
 ## What did you do last week? 
 Last week i worked on the derivable 1 and also wrote the requirements as needed.
 ## What will you do this week?  
-This week i will finish the derivable 1.
+This week i will finish the derivable 1, and I will start advancing with the requirements needed.
 ## Is there an obstacle?  
 The writing of the requirements was a bit slow at the start, because I wasn't understanding well what I was asked.

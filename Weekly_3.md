@@ -1,8 +1,15 @@
+# Maria Alejandra Ocampo
+## What did you do last week?
 
-# Maria Alejandra Ocampo  
-## What did you do last week?  
-## What will you do this week?  
-## Is there an obstacle?  
+Last week, my teammate Camilo and I worked on Deliverable 1. I also completed some pending tasks to keep the schedule up to date. Additionally, I conducted research on the municipalities and contributed to structuring the project requirements.
+
+## What will you do this week?
+
+This week, I will be working alongside my teammate Santiago on two functional requirements for the frontend: displaying the municipality list and providing detailed information for each municipality. We will also finish editing the video for Deliverable 1 and prepare a brief presentation for next week’s exhibition.
+
+## Is there an obstacle?
+
+The biggest challenge I see is the limited time for so much work. There is a lot to do, which means I am investing a significant amount of time in this project. However, I will try to balance everything. Fortunately, our team has been very supportive, which is great, but the academic workload still feels quite heavy 
 
 # Juan Esteban Alzate  
 ## What did you do last week?  

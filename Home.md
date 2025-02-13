@@ -41,5 +41,6 @@
 5. [Project References](Project-References)
 6. [Functional Requirements](Functional-Requirements)
 7. [Domain Model](Domain-Model)
+8. [Elevator Pitch](Elevator-Pitch)
 
 

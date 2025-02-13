@@ -256,12 +256,29 @@ This survey gathered insights from potential users regarding their travel prefer
 
 ### 3.6 Design Constraints  
 
-| **Code**  | **Requirement** | **Definition** |
-|-----------|---------------|---------------|
-| **DC001** | **Technology Stack Specification** | The system must be developed using **Django** as the main web framework and **Python** as the primary programming language. This ensures compatibility with the backend architecture and provides a structured development environment. |
-| **DC002** | **Data Security and Privacy Compliance** | The system must comply with **GDPR and local data protection regulations**, ensuring that user data is securely stored, processed, and transmitted. This includes encryption of sensitive data and secure authentication mechanisms. |
-| **DC003** | **Cloud-Based Hosting Requirement** | The system must be hosted on a **cloud-based infrastructure**, ensuring scalability, reliability, and availability. Cloud service providers such as AWS, Google Cloud, or Azure may be used based on project requirements. |
-| **DC004** | **Database Schema Standardization** | The system’s database structure must follow a **standardized schema** that supports scalability, efficiency, and data integrity. This includes defining proper data types, indexing strategies, and table relationships. |
+- Navegación Intuitiva y Accesible
+La aplicación debe incluir un menú de navegación visible en todas las páginas.
+Desde cualquier lugar de la aplicación, el usuario debe poder regresar fácilmente al Home (inicio).
+Usar breadcrumb navigation (rastro de migas de pan) para que el usuario siempre sepa dónde está.
+
+- Coherencia Visual y Experiencia de Usuario
+Mantener colores, fuentes y estilos de botones uniformes en todas las páginas.
+Usar una paleta de colores adecuada para la marca o temática de la aplicación.
+No abusar de diferentes tipos de letra, como máximo dos o tres fuentes en todo el sistema.
+
+- Home Page Informativa y Funcional
+La página de inicio debe tener una descripción clara de la aplicación y sus funciones.
+Debe incluir accesos rápidos a las secciones más importantes (ejemplo: "Explorar Rutas", "Ver Calendario", "Restaurantes").
+
+- Accesibilidad y Usabilidad
+Asegurarse de que los textos sean legibles (evitar fuentes muy pequeñas o de bajo contraste).
+Usar iconos representativos para facilitar la comprensión sin depender solo del texto.
+Incluir etiquetas y placeholders en formularios para que los usuarios sepan qué información ingresar.
+
+- Retroalimentación al Usuario
+Cuando un usuario realiza una acción (ejemplo: guardar un evento en el calendario), debe recibir una confirmación visual o sonora (ejemplo: un mensaje "Evento guardado exitosamente").
+Los errores deben mostrarse de manera clara y no genérica, por ejemplo:
+❌ "Error: La fecha ingresada no es válida" en lugar de "Error 500".
 
 
 

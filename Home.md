@@ -42,5 +42,6 @@
 6. [Functional Requirements](Functional-Requirements)
 7. [Domain Model](Domain-Model)
 8. [Elevator Pitch](Elevator-Pitch)
+9. [High Level Diagram](High-Level-Diagram)
 
 

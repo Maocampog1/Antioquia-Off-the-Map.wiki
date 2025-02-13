@@ -30,6 +30,9 @@ This week, I will work on the web mockup, developed in Figma. I will collaborate
 At the beginning of the semester, managing time and balancing it with other courses and projects is challenging. Another obstacle was getting started with the code, especially understanding Django's structure.
 
 # Camilo Salazar  
-## What did you do last week?  
+## What did you do last week? 
+Last week i worked on the derivable 1 and also wrote the requirements as needed.
 ## What will you do this week?  
+This week i will finish the derivable 1.
 ## Is there an obstacle?  
+The writing of the requirements was a bit slow at the start, because I wasn't understanding well what I was asked.

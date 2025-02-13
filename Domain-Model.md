@@ -1,6 +1,6 @@
 # 📌 Domain Model
 
-![Domain Model P1](https://github.com/user-attachments/assets/ddb143f6-36d6-4124-8c72-cca1c5d7b4a6)
+![Domain Model P1](https://github.com/user-attachments/assets/1c84166c-ce50-4498-ab25-656716658e81)
 
 ## 🧩 Entities 
 

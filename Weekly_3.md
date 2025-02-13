@@ -12,9 +12,18 @@ This week, I will be working alongside my teammate Santiago on two functional re
 The biggest challenge I see is the limited time for so much work. There is a lot to do, which means I am investing a significant amount of time in this project. However, I will try to balance everything. Fortunately, our team has been very supportive, which is great, but the academic workload still feels quite heavy 
 
 # Juan Esteban Alzate  
-## What did you do last week?  
+
+## What did you do last week? 
+
+The last week we work on the uml of data base and we talked about the requirements, and i startes to search all the information about my town asigned in the planner  
+
 ## What will you do this week?  
-## Is there an obstacle?  
+
+I'll record and edit the video for deriverable 1, and i'm gonna start to work in the database with my teamate camilo
+
+## Is there an obstacle? 
+
+Like the other weeks and probably all the weeks we're having a relly tight scheduler and it's really dificult do all the task on time for each project
 
 # Santiago Gomez  
 ## What did you do last week?  

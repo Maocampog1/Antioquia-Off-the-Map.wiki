@@ -7,9 +7,12 @@ Hola, soy María Alejandra, y vengo a presentarles un proyecto que revolucionar�
 
 💡 **¿Cómo lo hacemos?**
 
-1️⃣ A través de un algoritmo de recomendación que personaliza experiencias.
-2️⃣ Con rutas temáticas como la "Ruta del Café Desconocido" o la "Ruta de Cascadas y Ríos".
-3️⃣ Mediante contenido visualmente atractivo y estrategias digitales que posicionan estos destinos en la mente de los viajeros.
+- 1️⃣ A través de un algoritmo de recomendación que personaliza experiencias.
+
+- 2️⃣ Con rutas temáticas como la "Ruta del Café Desconocido" o la "Ruta de Cascadas y Ríos".
+
+- 3️⃣ Mediante contenido visualmente atractivo y estrategias digitales que posicionan estos destinos en la mente de los viajeros.
+
 
 📈 El impacto es claro: más oportunidades para los emprendedores locales, distribución equitativa del turismo y una experiencia única para los visitantes.
 

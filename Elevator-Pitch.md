@@ -6,6 +6,7 @@ Hola, soy María Alejandra, y vengo a presentarles un proyecto que revolucionar�
 🌎 Aquí es donde entra "Antioquia Off the Map". Nuestra plataforma conecta a los viajeros con destinos emergentes, creando rutas inteligentes y personalizadas que combinan los lugares más famosos con joyas escondidas. Desde San Rafael con sus ríos espectaculares hasta Tarso con su auténtica cultura cafetera, queremos que el turismo beneficie a toda Antioquia, no solo a unos pocos.
 
 💡 **¿Cómo lo hacemos?**
+
 1️⃣ A través de un algoritmo de recomendación que personaliza experiencias.
 2️⃣ Con rutas temáticas como la "Ruta del Café Desconocido" o la "Ruta de Cascadas y Ríos".
 3️⃣ Mediante contenido visualmente atractivo y estrategias digitales que posicionan estos destinos en la mente de los viajeros.

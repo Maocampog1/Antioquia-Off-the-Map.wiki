@@ -287,7 +287,8 @@ Los errores deben mostrarse de manera clara y no genérica, por ejemplo:
 ---
 
 ## 4. Video  
-*(Add your content here...)*  
+https://youtu.be/ic9CWNK7bYA?si=K3bY2OpQa7rAPLcK
+
 
 ---
 

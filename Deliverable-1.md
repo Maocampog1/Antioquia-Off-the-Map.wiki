@@ -256,30 +256,29 @@ This survey gathered insights from potential users regarding their travel prefer
 
 ### 3.6 Design Constraints  
 
-- Navegación Intuitiva y Accesible
-La aplicación debe incluir un menú de navegación visible en todas las páginas.
-Desde cualquier lugar de la aplicación, el usuario debe poder regresar fácilmente al Home (inicio).
-Usar breadcrumb navigation (rastro de migas de pan) para que el usuario siempre sepa dónde está.
+Intuitive and Accessible Navigation
+The application must include a navigation menu visible on all pages.
+Users should be able to easily return to the Home page from anywhere in the application.
+Use breadcrumb navigation so users always know where they are.
 
-- Coherencia Visual y Experiencia de Usuario
-Mantener colores, fuentes y estilos de botones uniformes en todas las páginas.
-Usar una paleta de colores adecuada para la marca o temática de la aplicación.
-No abusar de diferentes tipos de letra, como máximo dos o tres fuentes en todo el sistema.
+Visual Consistency and User Experience
+Maintain consistent colors, fonts, and button styles across all pages.
+Use a color palette appropriate for the brand or theme of the application.
+Avoid using too many different fonts—limit to a maximum of two or three throughout the system.
 
-- Home Page Informativa y Funcional
-La página de inicio debe tener una descripción clara de la aplicación y sus funciones.
-Debe incluir accesos rápidos a las secciones más importantes (ejemplo: "Explorar Rutas", "Ver Calendario", "Restaurantes").
+Informative and Functional Home Page
+The home page should have a clear description of the application and its features.
+It should include quick access to the most important sections (e.g., "Explore Routes," "View Calendar," "Restaurants").
 
-- Accesibilidad y Usabilidad
-Asegurarse de que los textos sean legibles (evitar fuentes muy pequeñas o de bajo contraste).
-Usar iconos representativos para facilitar la comprensión sin depender solo del texto.
-Incluir etiquetas y placeholders en formularios para que los usuarios sepan qué información ingresar.
+Accessibility and Usability
+Ensure that text is readable (avoid very small fonts or low-contrast text).
+Use representative icons to facilitate understanding without relying solely on text.
+Include labels and placeholders in forms so users know what information to enter.
 
-- Retroalimentación al Usuario
-Cuando un usuario realiza una acción (ejemplo: guardar un evento en el calendario), debe recibir una confirmación visual o sonora (ejemplo: un mensaje "Evento guardado exitosamente").
-Los errores deben mostrarse de manera clara y no genérica, por ejemplo:
-❌ "Error: La fecha ingresada no es válida" en lugar de "Error 500".
-
+User Feedback
+When a user performs an action (e.g., saving an event in the calendar), they should receive visual or audio confirmation (e.g., a message saying "Event successfully saved").
+Errors should be displayed clearly and not generically. For example:
+❌ "Error: The entered date is not valid" instead of "Error 500".
 
 
 

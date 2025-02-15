@@ -222,7 +222,6 @@ This survey gathered insights from potential users regarding their travel prefer
 (FR24) 24. The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. Validation criteria: Users must receive badges based on predefined engagement criteria. 
 
 ### 3.3 Usability Requirements  
-### 3.3 Usability Requirements
 
 | **ID**   | **Requirement**                                                                               | **Validation Criteria**                                                                     |
 | -------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -287,7 +286,8 @@ Errors should be displayed clearly and not generically. For example:
 
 ## 4. Video  
 https://youtu.be/ic9CWNK7bYA?si=K3bY2OpQa7rAPLcK
-# Note: We acknowledge that in the video, we mistakenly used the term platform instead of the correct term web application. This video was recorded on Tuesday, February 11, before we had a clear understanding of the concept. Unfortunately, we were unable to re-record it, so this note serves as a clarification to avoid any confusion.
+# Note:
+We acknowledge that in the video, we mistakenly used the term platform instead of the correct term web application. This video was recorded on Tuesday, February 11, before we had a clear understanding of the concept. Unfortunately, we were unable to re-record it, so this note serves as a clarification to avoid any confusion.
 
 
 ---

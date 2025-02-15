@@ -42,11 +42,11 @@ The web application aims to promote equitable tourism, support local economies, 
 
 ### 1.3 Product Overview  
 #### 1.3.1 Product Perspective  
-"Antioquia Off the Map" is a web application designed to centralize information about tourist destinations in Antioquia, focusing on lesser-known municipalities. As a standalone product, it operates independently, relying on modern web browsers for optimal performance and responsive design to ensure accessibility on both desktop and mobile devices.
 
-Developed using the Django web framework with Python, the application integrates frontend and backend functionalities seamlessly. It utilizes a relational database (PostgreSQL or MySQL) for efficient data management and incorporates external APIs for interactive maps and geolocation services.
+"Antioquia Off the Map" is a web application designed to centralize information about tourist destinations in Antioquia, focusing on lesser-known municipalities. As a standalone product, it operates independently, relying on modern web browsers for optimal performance.
+Developed using the Django web framework with Python, the application integrates frontend and backend functionalities seamlessly. It utilizes SQLite as its database for efficient data management and incorporates external APIs for interactive maps and geolocation services.
+The core functionality of "Antioquia Off the Map" focuses on connecting travelers with hidden destinations by providing information on accommodations, routes, and local events. Through an intuitive interface, users can discover, learn about, and share unique experiences in Antioquia’s lesser-known municipalities. In this way, the application promotes more equitable tourism, preventing overcrowding in popular destinations and fostering the development of other regions.
 
-The core functionality of "Antioquia Off the Map" revolves around providing personalized travel recommendations, user-generated content, and real-time information on routes, accommodations, and local events.
 
 #### 1.3.2 Product Functions  
 The web application will:

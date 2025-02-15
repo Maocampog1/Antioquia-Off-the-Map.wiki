@@ -84,7 +84,7 @@ a. Regulatory Policies:
 The app must adhere to data privacy regulations, which may restrict certain features or functionalities. Compliance with these policies ensures user data is protected.
 
 b. Hardware Limitations:
-Performance may be affected by users' hardware capabilities, particularly in rural areas with limited connectivity. Older devices or low-spec smartphones may struggle with demanding features, such as interactive maps or high-resolution images, leading to slower performance.
+Performance may be affected by users' hardware capabilities, particularly in rural areas with limited connectivity. Older devices may struggle with demanding features, such as interactive maps or high-resolution images, leading to slower performance.
 
 c. Integration with External Platforms:
 The app's integration with external services, such as mapping systems or social networks, could be limited by their respective API constraints. For instance, services like Google Maps may impose usage quotas, which could restrict the number of location requests. Social media platforms may also limit data sharing and access, which could affect the integration of user-generated content.
@@ -92,25 +92,22 @@ The app's integration with external services, such as mapping systems or social 
 d. Parallel Operation:
 During high-traffic periods, such as the Flower Festival or the Christmas season, simultaneous user access may challenge the app's scalability. This could lead to slower response times or potential outages if the system is overloaded.
 
-e. Audit Functions:
-Effective auditing may be limited by data availability and the system's ability to track user behavior. To address issues like spam or false information, the web application could implement a user reporting systems, enabling the detection of inappropriate content.
-
-f. Control Functions:
+e. Control Functions:
 Real-time updates, such as route availability and event schedules, require timely synchronization with external data sources. Delays in updating this information could lead to inaccuracies, impacting user experience and decision-making.
 
-g. Signal Handshake Protocols:
+f. Signal Handshake Protocols:
 Signal protocols like XON-XOFF or ACK-NACK may be impacted by network congestion or synchronization problems. In areas with weak mobile coverage or public Wi-Fi network issues, communication delays or data loss could disrupt app performance.
 
-h. Quality Requirements
-The web application must be reliable, scalable, and high-performing, necessitating regular testing and optimization. Given the interactive nature of the web application, quality control is crucial to moderate user-generated content. This ensures that information remains accurate and relevant, preventing misunderstandings and maintaining trust.
+g. Quality Requirements
+The web application must be reliable, and scalable, necessitating regular testing and optimization. Given the interactive nature of the web application, quality control is crucial to moderate user-generated content. This ensures that information remains accurate and relevant, preventing misunderstandings and maintaining trust.
 
-i. Criticality of the Application
+h. Criticality of the Application
 The app's success depends on providing accurate and fast tourist information while safeguarding user data.
 
-j. Safety and Security Considerations
+i. Safety and Security Considerations
 Basic security measures, such as encryption and secure authentication, must be implemented to protect user data. While the web application doesn’t handle highly sensitive data, the registration system will collect personal information, and it is critical to ensure the privacy and security of that data.
 
-k.Physical/Mental Considerations
+j.Physical/Mental Considerations
 While not a fully inclusive web application, the app should prioritize user-friendly design to ensure intuitive navigation. Basic accessibility features will help users easily find relevant information and enjoy a seamless experience.
 
 ### 1.4 Definitions  

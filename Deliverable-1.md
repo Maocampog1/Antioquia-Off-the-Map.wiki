@@ -32,13 +32,13 @@
 The purpose of the "Antioquia Off the Map" project is to address the lack of visibility and promotion for municipalities in Antioquia that have significant tourism potential but remain overshadowed by more popular destinations like Medellín, Guatapé, and Jardín. This issue often results in unequal tourism distribution, limited economic growth for local communities, and missed opportunities for travelers to explore authentic cultural and natural experiences. "Antioquia Off the Map" was conceived to offer a solution by providing a centralized web application that highlights these lesser-known towns, offering detailed information on routes, accommodations, restaurants, and events. The project aims to promote equitable tourism development, support local economies, and inspire travelers to discover the hidden gems of Antioquia.
 
 ### 1.2 Scope  
-We will develop a web application named "Antioquia Off the Map", a platform to promote tourism in lesser-known municipalities of Antioquia. The software will include:
+We will develop a web application named "Antioquia Off the Map", a web application to promote tourism in lesser-known municipalities of Antioquia. The software will include:
 - Municipalities List: Categorized destinations for easy browsing.
 - Detailed Municipality Pages: Comprehensive info on attractions, accommodations, and local traditions.
 - Interactive Maps: Detailed routes and transport options.
 - Events Calendar: Local festivals and events.
 - User Reviews & Ratings: Community-driven reviews for destinations and services.
-The platform aims to promote equitable tourism, support local economies, and inspire travelers to explore hidden gems in Antioquia. 
+The web application aims to promote equitable tourism, support local economies, and inspire travelers to explore hidden gems in Antioquia. 
 
 ### 1.3 Product Overview  
 #### 1.3.1 Product Perspective  
@@ -93,7 +93,7 @@ d. Parallel Operation:
 During high-traffic periods, such as the Flower Festival or the Christmas season, simultaneous user access may challenge the app's scalability. This could lead to slower response times or potential outages if the system is overloaded.
 
 e. Audit Functions:
-Effective auditing may be limited by data availability and the system's ability to track user behavior. To address issues like spam or false information, the platform could implement a user reporting systems, enabling the detection of inappropriate content.
+Effective auditing may be limited by data availability and the system's ability to track user behavior. To address issues like spam or false information, the web application could implement a user reporting systems, enabling the detection of inappropriate content.
 
 f. Control Functions:
 Real-time updates, such as route availability and event schedules, require timely synchronization with external data sources. Delays in updating this information could lead to inaccuracies, impacting user experience and decision-making.
@@ -102,16 +102,16 @@ g. Signal Handshake Protocols:
 Signal protocols like XON-XOFF or ACK-NACK may be impacted by network congestion or synchronization problems. In areas with weak mobile coverage or public Wi-Fi network issues, communication delays or data loss could disrupt app performance.
 
 h. Quality Requirements
-The platform must be reliable, scalable, and high-performing, necessitating regular testing and optimization. Given the interactive nature of the platform, quality control is crucial to moderate user-generated content. This ensures that information remains accurate and relevant, preventing misunderstandings and maintaining trust.
+The web application must be reliable, scalable, and high-performing, necessitating regular testing and optimization. Given the interactive nature of the web application, quality control is crucial to moderate user-generated content. This ensures that information remains accurate and relevant, preventing misunderstandings and maintaining trust.
 
 i. Criticality of the Application
 The app's success depends on providing accurate and fast tourist information while safeguarding user data.
 
 j. Safety and Security Considerations
-Basic security measures, such as encryption and secure authentication, must be implemented to protect user data. While the platform doesn’t handle highly sensitive data, the registration system will collect personal information, and it is critical to ensure the privacy and security of that data.
+Basic security measures, such as encryption and secure authentication, must be implemented to protect user data. While the web application doesn’t handle highly sensitive data, the registration system will collect personal information, and it is critical to ensure the privacy and security of that data.
 
 k.Physical/Mental Considerations
-While not a fully inclusive platform, the app should prioritize user-friendly design to ensure intuitive navigation. Basic accessibility features will help users easily find relevant information and enjoy a seamless experience.
+While not a fully inclusive web application, the app should prioritize user-friendly design to ensure intuitive navigation. Basic accessibility features will help users easily find relevant information and enjoy a seamless experience.
 
 ### 1.4 Definitions  
 | **Term**                  | **Definition**                                                                 |
@@ -124,9 +124,9 @@ While not a fully inclusive platform, the app should prioritize user-friendly de
 | **GPS**                   | Global Positioning System. A satellite-based technology used for geolocation and mapping. |
 | **Municipality**          | A local administrative division in Antioquia, Colombia, with unique cultural, natural, and tourist attractions. |
 | **Scalability**           | The ability of a system or application to handle increased workload or user demand efficiently without compromising performance. |
-| **SEO**                   | Search Engine Optimization. Techniques to improve the platform’s visibility and ranking on search engines like Google. |
-| **UI/UX**                 | User Interface/User Experience. Refers to the design, layout, and usability of the platform, ensuring a smooth and intuitive experience for users. |
-| **User-Generated Content**| Content (e.g., photos, reviews, tips) created and shared by users on the platform, enhancing community engagement and trust. |
+| **SEO**                   | Search Engine Optimization. Techniques to improve the web application’s visibility and ranking on search engines like Google. |
+| **UI/UX**                 | User Interface/User Experience. Refers to the design, layout, and usability of the web application, ensuring a smooth and intuitive experience for users. |
+| **User-Generated Content**| Content (e.g., photos, reviews, tips) created and shared by users on the web application, enhancing community engagement and trust. |
 | **XON-XOFF**              | A flow control protocol used in data communication to manage the transmission of data between devices, preventing data overflow. |
 | **Tourism in Antioquia**  | Refers to the activities, services, and infrastructure related to travel and exploration in the department of Antioquia, Colombia, including cultural, natural, and gastronomic attractions. |
 
@@ -142,15 +142,15 @@ This source provides insights into the current tourism infrastructure and data m
 
 - Antioquia Es Mágica. (2023). Well-being - Antioquia es Mágica. Retrieved from [Turismo Antioquia](https://turismoantioquia.travel/).
 
-A similar platform to our project but with a different focus, offering inspiration for design and functionality.
+A similar web application to our project but with a different focus, offering inspiration for design and functionality.
 
 - Viajes Comfama. (2021). Tourism and Ecotourism in Antioquia | Destinations in Antioquia. Retrieved from [Viajes Comfama](https://www.viajescomfama.com/destinos/antioquia).
 
-This source highlights popular and lesser-known destinations in Antioquia, providing valuable data for our platform.
+This source highlights popular and lesser-known destinations in Antioquia, providing valuable data for our web application.
 
 - Tripadvisor. (n.d.). Tourism Attractions in Antioquia. Retrieved from [Tripadvisor](https://www.tripadvisor.co/Attractions-g2437756-Activities-Antioquia_Department.html).
 
-A well-known platform for tourism reviews and recommendations, offering insights into user preferences and expectations.
+A well-known web application for tourism reviews and recommendations, offering insights into user preferences and expectations.
 
 - User Survey Data. (2025). Independent Survey on Travel Preferences in Antioquia. Conducted via Google Forms.
 This survey gathered insights from potential users regarding their travel preferences and challenges when exploring lesser-known destinations in Antioquia. The data played a key role in defining the software requirements. [Survey Link](https://docs.google.com/forms/d/e/1FAIpQLSeG-otfH4Xg_EMV24lSOTRDYiXLcRzfgicI89iL1_br1GX8Kw/viewform?usp=sharing).  
@@ -217,7 +217,7 @@ This survey gathered insights from potential users regarding their travel prefer
 
 (F221) 22. The system could provide the user with the ability to submit requests for missing features or provide feedback. Validation criteria: Submitted suggestions must be stored and accessible for review. 
 
-(FR23) 23. The system could provide the user with the ability to switch the platform to English for international users. Validation criteria: The platform’s content must be fully translated when the language is changed. 
+(FR23) 23. The system could provide the user with the ability to switch the web application to English for international users. Validation criteria: The web application’s content must be fully translated when the language is changed. 
 
 (FR24) 24. The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. Validation criteria: Users must receive badges based on predefined engagement criteria. 
 
@@ -226,8 +226,8 @@ This survey gathered insights from potential users regarding their travel prefer
 
 | **ID**   | **Requirement**                                                                               | **Validation Criteria**                                                                     |
 | -------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| **UR01** | The system must have a simple and intuitive design.                                         | Users should be able to navigate the platform easily without prior instructions.          |
-| **UR02** | The system must use visually appealing images and a pleasant color palette.                | The platform should include high-quality images and a well-chosen color combination.      |
+| **UR01** | The system must have a simple and intuitive design.                                         | Users should be able to navigate the web application easily without prior instructions.          |
+| **UR02** | The system must use visually appealing images and a pleasant color palette.                | The web application should include high-quality images and a well-chosen color combination.      |
 | **UR03** | The system must allow users to find what they need in just a few clicks.                   | Key functions (search, destinations, reviews) should be accessible within a few clicks.  |
 | **UR04** | The system must provide clear and readable typography.                                      | The text should be easy to read to ensure a comfortable user experience.                 |
 | **UR05** | The system must provide clear feedback when something is right or wrong.                   | Buttons, forms, and actions should provide immediate confirmation or error messages.     |
@@ -236,9 +236,9 @@ This survey gathered insights from potential users regarding their travel prefer
 
 | **Code**  | **Requirement**                 | **Definition**  |
 |-----------|---------------------------------|----------------|
-| **PR001** | **Concurrent Users Support**    | The system shall support up to **500 concurrent users** without performance degradation. This ensures a stable and responsive platform under normal and peak usage scenarios. |
+| **PR001** | **Concurrent Users Support**    | The system shall support up to **500 concurrent users** without performance degradation. This ensures a stable and responsive web application under normal and peak usage scenarios. |
 | **PR002** | **Search Response Time**        | The system shall return search results for a municipality within **3 seconds** under normal load conditions. This guarantees a smooth and efficient user experience when searching for destinations. |
-| **PR003** | **Data Storage Capacity**       | The platform shall handle up to **100 user reviews and 500 ratings** without impacting performance. This ensures scalability for user-generated content. |
+| **PR003** | **Data Storage Capacity**       | The web application shall handle up to **100 user reviews and 500 ratings** without impacting performance. This ensures scalability for user-generated content. |
 | **PR004** | **Image Upload Performance**    | The system shall process and store images up to **5 MB** within **10 seconds** in the user-generated content section. This ensures a seamless experience when uploading travel photos. |
 | **PR005** | **Route and Toll Data Loading** | The system shall load route information, including **toll costs**, within **2 seconds** after a user selects a destination. This ensures quick access to travel cost estimates. |
 

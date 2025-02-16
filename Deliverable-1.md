@@ -250,28 +250,32 @@ This survey gathered insights from potential users regarding their travel prefer
 
 ### 3.6 Design Constraints  
 
-Intuitive and Accessible Navigation
-The application must include a navigation menu visible on all pages.
-Users should be able to easily return to the Home page from anywhere in the application.
-Use breadcrumb navigation so users always know where they are.
+**Intuitive and Accessible Navigation:** 
 
-Visual Consistency and User Experience
-Maintain consistent colors, fonts, and button styles across all pages.
-Use a color palette appropriate for the brand or theme of the application.
-Avoid using too many different fonts—limit to a maximum of two or three throughout the system.
+- The web application must include a navigation menu visible on all pages.
+- Users should be able to easily return to the Home page from anywhere in the application.
+- Use breadcrumb navigation so users always know where they are.
 
-Informative and Functional Home Page
-The home page should have a clear description of the application and its features.
-It should include quick access to the most important sections (e.g., "Explore Routes," "View Calendar," "Restaurants").
+**Visual Consistency and User Experience: **
 
-Accessibility and Usability
-Ensure that text is readable (avoid very small fonts or low-contrast text).
-Use representative icons to facilitate understanding without relying solely on text.
-Include labels and placeholders in forms so users know what information to enter.
+- Maintain consistent colors, fonts, and button styles across all pages.
+- Use a color palette appropriate for the brand or theme of the application.
+- Avoid using too many different fonts—limit to a maximum of two or three throughout the system.
 
-User Feedback
-When a user performs an action (e.g., saving an event in the calendar), they should receive visual or audio confirmation (e.g., a message saying "Event successfully saved").
-Errors should be displayed clearly and not generically. For example:
+**Informative and Functional Home Page:**
+
+- The home page should have a clear description of the application and its features.
+- It should include quick access to the most important sections (e.g., "Explore Routes," "View Calendar," "Restaurants").
+
+**Accessibility and Usability:**
+
+- Ensure that text is readable (avoid very small fonts or low-contrast text).
+- Use representative icons to facilitate understanding without relying solely on text.
+- Include labels and placeholders in forms so users know what information to enter.
+
+**User Feedback:**
+- When a user performs an action (e.g., saving an event in the calendar), they should receive visual or audio confirmation (e.g., a message saying "Event successfully saved").
+- Errors should be displayed clearly and not generically. For example:
 ❌ "Error: The entered date is not valid" instead of "Error 500".
 
 

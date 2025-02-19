@@ -11,19 +11,19 @@
 
 ### Weekly Meetings
 - [Weekly 1: 2025‐01‐28](Weekly-1)
-- [Weekly 2: 2025‐01‐04](Weekly-2)
+- [Weekly 2: 2025‐02‐04](Weekly-2)
 - [Weekly 3: 2025‐02‐11](Weekly-3)
 - [Weekly 4: 2025‐02‐18](Weekly-4)
 - [Weekly 5: 2025‐02‐25](Weekly-5)
 - [Weekly 6: 2025‐03‐04](Weekly-6)
 - [Weekly 7: 2025‐03‐11](Weekly-7)
-- [Weekly 8: 2025‐03‐19](Weekly-8)
-- [Weekly 9: 2025‐03‐26](Weekly-9)
+- [Weekly 8: 2025‐03‐18](Weekly-8)
+- [Weekly 9: 2025‐03‐25](Weekly-9)
 - [Weekly 10: 2025‐04‐1](Weekly-10)
 - [Weekly 11: 2025‐04‐8](Weekly-11)
-- [Weekly 12: 2025‐04‐15](Weekly-12)
-- [Weekly 13: 2025‐04‐22](Weekly-13)
-- [Weekly 14: 2025‐04‐28](Weekly-14)
+- [Weekly 12: 2025‐04‐22](Weekly-12)
+- [Weekly 13: 2025‐04‐29](Weekly-13)
+- [Weekly 14: 2025‐05‐06](Weekly-14)
 - [Weekly 15: 2025‐05‐13](Weekly-15)
 
 ### Retrospective

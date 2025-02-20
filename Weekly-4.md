@@ -6,8 +6,12 @@
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
+I worked on the development of the Basic Search and event calendar with Camilo, both reviwed the deliverable 1, and we were trying to improve the deliverable according to paolas's recommendations.
 ## What will you do this week?  
+I'll start an investigation that how we can implement an interactive map with routes and cost.
 ## Is there an obstacle?  
+Probably as always all the burdens of college and exams and overlapping work schedules with everyone can complicate things a lot at times.
+
 
 # Santiago Gomez  
 ## What did you do last week?  

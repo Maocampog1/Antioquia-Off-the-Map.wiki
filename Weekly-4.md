@@ -1,8 +1,13 @@
 
 # Maria Alejandra Ocampo  
-## What did you do last week?  
-## What will you do this week?  
-## Is there an obstacle?  
+## What did you do last week?
+Last week, I worked on the assigned requirement of creating the list of municipalities, ensuring it was ready for Sprint 1.
+
+## What will you do this week?
+This week, I will work on the elevator pitch for the first presentation. We will also start making progress on Deliverable 2 with the task of creating the High-Level Diagram. Additionally, we need to start planning how to distribute the other requirements to develop the remaining functionalities for Antioquia Off the Map.
+
+## Is there an obstacle?
+Communication and lack of familiarity with some tools have been obstacles. I initially thought we couldn’t use JavaScript, but during Weekly 4, my teammates clarified this, which will allow us to implement better functionalities when designing the frontend.
 
 # Juan Esteban Alzate  
 ## What did you do last week?  

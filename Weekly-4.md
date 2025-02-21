@@ -20,8 +20,13 @@ Probably as always all the burdens of college and exams and overlapping work sch
 
 # Santiago Gomez  
 ## What did you do last week?  
-## What will you do this week?  
+Last week, I started developing my assigned requirement: creating the detailed municipality pages. I also worked on the styles by creating a prototype in Figma and implementing Tailwind to complete this task.
+
+## What will you do this week?
+This week, I will continue working on the prototype. I will start implementing my assigned requirement for this sprint and, together with my teammates, finish the high-level diagram. 
+
 ## Is there an obstacle?   
+My design skills are not the best, so I am doing my best to improve the web application's appearance. Another obstacle was implementing Tailwind in the project. Node.js is still new to me, so understanding its functionality and installation was challenging.
 
 # Camilo Salazar  
 ## What did you do last week?

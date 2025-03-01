@@ -37,11 +37,11 @@ maybe the week of midterms and the stress we suffered many times could affect th
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week I helped finishing some details of the derivable 1, as well as finishing the requirement assigned to me, and also helping with what we would be saying in the exposition.
 
 ## What will you do this week?
-
+This week I will have a meeting to see what are we going to make after, and which requirements are the next to be done.
 
 ## Is there an obstacle? 
-
+Not really, maybe learning how the data base works, but it wasn't a big issue.
 

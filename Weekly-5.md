@@ -1,12 +1,13 @@
 
 # Maria Alejandra Ocampo  
 ## What did you do last week?
-
+We successfully completed the first deliverable, presenting all the progress made during the first sprint. It was a great opportunity to consolidate our work and ensure that we are aligned with the project's objectives.
 
 ## What will you do this week?
-
+This week, I will begin defining the requirements for sprint 2 and distributing them among the team members to maintain momentum and keep the development on track. Additionally, I will start exploring ways to implement the advanced search functionality.
 
 ## Is there an obstacle?
+Midterms and the heavy workload can still be a challenge, but after last week’s experience, we are learning to manage stress better. The key will be staying organized and supporting each other to maintain productivity without feeling overwhelmed.
 
 
 # Juan Esteban Alzate  

@@ -1,13 +1,13 @@
 
 # Maria Alejandra Ocampo  
 ## What did you do last week?
-
+Last week, we defined the requirements for Sprint 2 and distributed them among the team members to maintain momentum. In my case, I worked on the Experience Search and Accommodation Guide functionalities related to the search feature.
 
 ## What will you do this week?
-
+This week, we will start Delivery 2. Together with my teammates, we will work on the design in Figma and begin coding our assigned requirements.
 
 ## Is there an obstacle?
-
+A major obstacle is that we are not yet very familiar with Figma, and we are unsure how to create proper diagrams. However, we plan to watch tutorials and ask the professor for guidance.
 
 
 # Juan Esteban Alzate  

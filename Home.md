@@ -43,5 +43,6 @@
 7. [Domain Model](Domain-Model)
 8. [Elevator Pitch](Elevator-Pitch)
 9. [High Level Diagram](High-Level-Diagram)
+10.[Deployment Diagram](Deployment-Diagram)
 
 

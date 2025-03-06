@@ -22,14 +22,14 @@ I have been a bit sick this week and it has been difficult to be at 100% but we 
 
 
 # Santiago Gomez  
-## What did you do last week?
+## What did you do last week?  
+As a Scrum Master, I worked on sprint planning, assigned requirements, and fixed the project's architecture by implementing `base.html` and handling static files.
 
+## What will you do this week?  
+I will work on deployment, component, and data diagrams, especially deployment with my teammate Maria Alejandra. Additionally, I will continue working on the requirements and learning how to manage the necessary APIs.
 
-## What will you do this week?
-
-
-## Is there an obstacle?
-
+## Is there an obstacle?  
+None.
 
 
 # Camilo Salazar  

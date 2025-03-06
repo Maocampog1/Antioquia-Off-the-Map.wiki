@@ -34,10 +34,10 @@ None.
 
 # Camilo Salazar  
 ## What did you do last week?
-
+This week, I created the data model, making sure that what was in the domain model was correct. If I found something that didn’t make much sense with how we are currently developing the application, I removed it.
 
 ## What will you do this week?
-
+This week, I will create the mockup for the requirement assigned to me and maybe start coding it.
 
 ## Is there an obstacle? 
 

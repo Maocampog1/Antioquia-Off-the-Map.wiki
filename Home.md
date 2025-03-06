@@ -44,5 +44,6 @@
 8. [Elevator Pitch](Elevator-Pitch)
 9. [High Level Diagram](High-Level-Diagram)
 10. [Deployment Diagram](Deployment-Diagram)
+11. [Data Model](Data-Model)
 
 

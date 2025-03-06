@@ -40,4 +40,4 @@ This week, I created the data model, making sure that what was in the domain mod
 This week, I will create the mockup for the requirement assigned to me and maybe start coding it.
 
 ## Is there an obstacle? 
-
+No.

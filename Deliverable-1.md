@@ -188,7 +188,8 @@ This survey gathered insights from potential users regarding their travel prefer
 
 (FR09) 9. The system shall show the user an IA based suggestions based on user preferences and past searches; Validation criteria: The suggestions are coherent. 
 
-(FR10) 10. The system shall provide the user with the ability to compare costs between accommodations. Validation criteria: The cost comparison must be displayed correctly. 
+(FR10) 10. The system shall allow the user to search for experiences in each municipality, including accommodation, dining, and activities.
+Validation criteria: The search results must correctly display the available experiences categorized by "Where to eat," "Where to stay," and "Things to do." 
 
 (FR11) 11. The system shall provide the user with the ability to create an account and log in to access personalized features. Validation criteria: The user must be able to register, log in, and log out. 
 

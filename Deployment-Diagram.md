@@ -1,4 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/fb849aff-397c-4653-8540-6503cee2201e)
+![image](https://github.com/user-attachments/assets/956f5ec7-5642-4ed5-b941-e0e6183bb6d2)
+
 
 Link: https://app.creately.com/d/EzWMBVVlSVB/edit

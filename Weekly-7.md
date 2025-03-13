@@ -1,12 +1,13 @@
 
 # Maria Alejandra Ocampo  
 ## What did you do last week?
-
+Last week, we started working on Deliverable 2. I focused on the two requirements assigned to me, and over the weekend, I pretty much finished them. There are still a few things to polish, but my part is almost done.
 
 ## What will you do this week?
-
+We haven’t started working on the functionalities in Figma yet, so we’ll be doing that throughout the week. We also need to record the video and do a thorough review to make sure each diagram matches the corresponding requirements and code so that everything makes sense. Another priority for this week is making sure the final submission is well-presented.
 
 ## Is there an obstacle?
+One challenge I faced was working with filters in code—I had never done it before, and I realized it’s more complex than I expected since it heavily depends on the database and other factors. Another issue was the lack of clear communication when making commits. Since I’m new to this, there were some conflicts. The Scrum Master advised me to make more frequent commits instead of just a few long ones, so things are clearer and easier to follow. I really liked that idea! Now, I just need to watch a quick course on commit :)
 
 
 

@@ -46,5 +46,6 @@
 10. [Deployment Diagram](Deployment-Diagram)
 11. [Component Diagram](Component-Diagram)
 12. [Data Model](Data-Model)
+13. [Mockup](mockup)
 
 

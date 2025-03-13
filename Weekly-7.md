@@ -35,9 +35,10 @@ One challenge I faced was working with filters in code—I had never done it bef
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week, I worked on completing my requirement, as well as creating and refining the data model based on suggestions from my colleagues.
 
 ## What will you do this week?
-
+This week, I will finalize my requirement, make further corrections to the data model, and have a meeting with my team to discuss potential improvements.
 
 ## Is there an obstacle? 
+Determining all the necessary tables and fields for the database.

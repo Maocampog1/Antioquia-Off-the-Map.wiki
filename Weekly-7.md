@@ -13,13 +13,13 @@ One challenge I faced was working with filters in code—I had never done it bef
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
-
+Last, week i worked on my requirements and learning how i can implement the FR14 Advanced search and i start my mockup in figma so, i'll see a lot of videos about all stuff
 
 ## What will you do this week?  
 
-
+i'd finish the requeriment fr14 advanced search, mockup with figma, i'll fix the sintaxys/structure of some requeriments in the backlog to verify if us system is consistent with all the diagramas
 ## Is there an obstacle?  
-
+Not really i just learn a lot of tailwind and django because when i started the development of the requeriment 14 and i had a lot of problems with the querys so i just had to remember data bases from the last semester.
 
 
 # Santiago Gomez  

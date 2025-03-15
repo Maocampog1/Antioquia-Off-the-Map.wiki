@@ -20,16 +20,16 @@
 ## 1. Architecture & Data
 
 ### 1.1 Deployment Diagram  
-[Description of the Deployment Diagram and integration of system elements.]
+![image](https://github.com/user-attachments/assets/cba8e98a-6f66-43d0-b55c-d135c654a779)
+
 
 ### 1.2 Component Diagram  
-[Description of the Component Diagram, software modules, and dependencies.]
 
 ![image](https://github.com/user-attachments/assets/8736296f-ed3b-4103-91d2-2e0d7866e2a5)
 
 
 ### 1.3 Data Model  
-[Description of the Relational Database Model (RDS).
+
 
 ![image](https://github.com/user-attachments/assets/73dcd4f0-0e54-4f0c-b6bb-e509b77d9299)
 

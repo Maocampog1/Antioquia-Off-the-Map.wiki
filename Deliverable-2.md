@@ -26,7 +26,10 @@
 [Description of the Component Diagram, software modules, and dependencies.]
 
 ### 1.3 Data Model  
-[Description of the Relational Database Model (RDS).]
+[Description of the Relational Database Model (RDS).
+
+![image](https://github.com/user-attachments/assets/73dcd4f0-0e54-4f0c-b6bb-e509b77d9299)
+
 
 ## 2. Mockups  
 [Wireframes and mockups representing the solution's views.]

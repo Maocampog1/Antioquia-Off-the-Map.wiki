@@ -59,3 +59,4 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 - [Weekly 7: 2025‐03‐11](Weekly-7)
 - [Retrospective 2](./Retrospective_2) 
 
+

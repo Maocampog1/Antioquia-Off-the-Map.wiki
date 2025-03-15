@@ -38,6 +38,9 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 ## 2. Mockups  
 (FR10) Experience search 
 ![mokeupFR10](https://github.com/user-attachments/assets/d0c5ae78-4c5e-460d-a991-c0927ceaa4bc)
+(FR15) Accomodation guide
+![FR15](https://github.com/user-attachments/assets/11f9a1a0-0292-4e3d-a107-ff5ac3f980e6)
+
 
 
 ## 3. Repository  

@@ -24,6 +24,8 @@
 
 ### 1.2 Component Diagram  
 [Description of the Component Diagram, software modules, and dependencies.]
+![image](https://github.com/user-attachments/assets/8736296f-ed3b-4103-91d2-2e0d7866e2a5)
+
 
 ### 1.3 Data Model  
 [Description of the Relational Database Model (RDS).

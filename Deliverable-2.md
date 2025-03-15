@@ -42,7 +42,9 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 ![FR15](https://github.com/user-attachments/assets/11f9a1a0-0292-4e3d-a107-ff5ac3f980e6)
 
 (FR14) Advanced search system
-![Sin título](https://github.com/user-attachments/assets/6072a98b-421d-4991-9a9f-bfbd5d2e84e9)
+
+![fr14](https://github.com/user-attachments/assets/86007416-b0cc-452e-80f9-48af06edff08)
+
 
 ## 3. Repository  
 
@@ -58,5 +60,4 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 - [Weekly 6: 2025‐03‐04](Weekly-6)
 - [Weekly 7: 2025‐03‐11](Weekly-7)
 - [Retrospective 2](./Retrospective_2) 
-
 

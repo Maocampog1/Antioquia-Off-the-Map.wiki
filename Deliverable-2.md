@@ -43,7 +43,7 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 
 (FR14) Advanced search system
 
-![fr14](https://github.com/user-attachments/assets/86007416-b0cc-452e-80f9-48af06edff08)
+![FR14](https://github.com/user-attachments/assets/173e1e98-f5de-4479-91e7-7df365ca6c5d)
 
 
 ## 3. Repository  

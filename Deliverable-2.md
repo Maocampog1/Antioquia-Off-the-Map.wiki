@@ -50,4 +50,10 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 [Video link and structure.]
 
 ## 5. Project Management  
-[Meeting records, sprint retrospectives, and updated task status.]
+
+- [Weekly 4: 2025‐02‐18](./Weekly_4)
+- [Weekly 5: 2025‐02‐25](./Weekly_5)
+- [Weekly 6: 2025‐03‐04](./Weekly_6)
+- [Weekly 7: 2025‐03‐11](./Weekly_7)
+- [Retrospective 2](./Retrospective_2) 
+

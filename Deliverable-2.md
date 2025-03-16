@@ -20,7 +20,7 @@
 ## 1. Architecture & Data
 
 ### 1.1 Deployment Diagram  
-![image](https://github.com/user-attachments/assets/3ddbefc8-ebb6-4c03-99a5-d87706cc933d)
+![image](https://github.com/user-attachments/assets/a2ea896a-a559-4ebd-a19c-ca4863086ffe)
 
 
 

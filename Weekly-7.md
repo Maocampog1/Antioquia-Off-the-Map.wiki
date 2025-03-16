@@ -23,13 +23,14 @@ Not really i just learn a lot of tailwind and django because when i started the 
 
 
 # Santiago Gomez  
-## What did you do last week?
+## What did you do last week?  
+I worked on the architecture diagrams, especially the deployment diagram. I continued working on my requirement and started my mockup in Figma.  
 
+## What will you do this week?  
+I will finish and review Deliverable 2, ensure that the diagrams have logic and consistency, and continue working on my requirement.  
 
-## What will you do this week?
-
-
-## Is there an obstacle?
+## Is there an obstacle?  
+For my requirement, listing public transportation costs is a challenge because the goal is to scrape this information from another web application.  
 
 
 

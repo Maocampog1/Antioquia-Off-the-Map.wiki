@@ -45,6 +45,8 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 
 ![FR14](https://github.com/user-attachments/assets/173e1e98-f5de-4479-91e7-7df365ca6c5d)
 
+https://www.figma.com/design/SGVhRLMI9eNLjxadOE6Rgq/Antioquia-Off-The-Map?node-id=0-1&t=gsRv4QfogEiCkqwM-1
+
 
 ## 3. Repository  
 

@@ -30,8 +30,7 @@
 
 ### 1.3 Data Model  
 
-
-![image](https://github.com/user-attachments/assets/73dcd4f0-0e54-4f0c-b6bb-e509b77d9299)
+![image](https://github.com/user-attachments/assets/dfe45857-5bb5-46bc-8c68-d29731fb35fb)
 
 The fields **image, profile picture** are images, but MySQL workbench doesn't have that type of data
 

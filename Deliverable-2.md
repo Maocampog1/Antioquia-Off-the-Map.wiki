@@ -36,16 +36,16 @@
 The fields **image, profile picture** are images, but MySQL workbench doesn't have that type of data
 
 ## 2. Mockups  
-(FR10) Experience search 
+### (FR10) Experience search 
 ![mokeupFR10](https://github.com/user-attachments/assets/d0c5ae78-4c5e-460d-a991-c0927ceaa4bc)
-(FR15) Accomodation guide
+### (FR15) Accomodation guide
 ![FR15](https://github.com/user-attachments/assets/11f9a1a0-0292-4e3d-a107-ff5ac3f980e6)
 
-(FR14) Advanced search system
+### (FR14) Advanced search system
 
 ![FR14](https://github.com/user-attachments/assets/173e1e98-f5de-4479-91e7-7df365ca6c5d)
 
-(FR04) Interactive map with routes
+### (FR04) Interactive map with routes
 
 ![image](https://github.com/user-attachments/assets/bb40b9f4-24dd-44b5-821e-b14b7424ceec)
 

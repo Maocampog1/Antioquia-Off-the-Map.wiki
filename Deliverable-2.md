@@ -45,6 +45,11 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 
 ![FR14](https://github.com/user-attachments/assets/173e1e98-f5de-4479-91e7-7df365ca6c5d)
 
+(FR04) Interactive map with routes
+
+![image](https://github.com/user-attachments/assets/bb40b9f4-24dd-44b5-821e-b14b7424ceec)
+
+
 https://www.figma.com/design/SGVhRLMI9eNLjxadOE6Rgq/Antioquia-Off-The-Map?node-id=0-1&t=gsRv4QfogEiCkqwM-1
 
 

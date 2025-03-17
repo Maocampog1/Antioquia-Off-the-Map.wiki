@@ -7,13 +7,13 @@
    - [1.2 Component Diagram](#12-component-diagram)  
    - [1.3 Data Model](#13-data-model)  
 
-2. [Mockups](#mockups)  
+2. [Mockups](#2-mockups)  
 
-3. [Repository](#repository)  
+3. [Repository](#3-repository)  
 
-4. [Video](#video)  
+4. [Video](#3-video)  
 
-5. [Project Management](#project-management)  
+5. [Project Management](#5-project-management)  
 
 ---
 

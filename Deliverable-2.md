@@ -2,18 +2,18 @@
 
 ## Table of Contents
 
-1. [Architecture & Data](#architecture--data)  
+- 1. [Architecture & Data](#architecture--data)  
    - [1.1 Deployment Diagram](#11-deployment-diagram)  
    - [1.2 Component Diagram](#12-component-diagram)  
    - [1.3 Data Model](#13-data-model)  
 
-2. [Mockups](#mockups)  
+- 2. [Mockups](#mockups)  
 
-3. [Repository](#repository)  
+- 3. [Repository](#repository)  
 
-4. [Video](#video)  
+- 4. [Video](#video)  
 
-5. [Project Management](#project-management)  
+- 5. [Project Management](#project-management)  
 
 ---
 

@@ -47,7 +47,11 @@ The fields **image, profile picture** are images, but MySQL workbench doesn't ha
 
 ### (FR04) Interactive map with routes
 
-![image](https://github.com/user-attachments/assets/bb40b9f4-24dd-44b5-821e-b14b7424ceec)
+![image](https://github.com/user-attachments/assets/3d1b1677-2771-4421-b603-2d6dee237074)
+
+### (FR18) Toll cost information
+
+![image](https://github.com/user-attachments/assets/cf22fc43-ab79-4a5a-bbe3-673616483c61)
 
 
 https://www.figma.com/design/SGVhRLMI9eNLjxadOE6Rgq/Antioquia-Off-The-Map?node-id=0-1&t=gsRv4QfogEiCkqwM-1

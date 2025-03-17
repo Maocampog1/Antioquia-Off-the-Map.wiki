@@ -11,7 +11,7 @@
 
 3. [Repository](#3-repository)  
 
-4. [Video](#3-video)  
+4. [Video](#4-video)  
 
 5. [Project Management](#5-project-management)  
 

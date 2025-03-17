@@ -59,7 +59,7 @@ https://www.figma.com/design/SGVhRLMI9eNLjxadOE6Rgq/Antioquia-Off-The-Map?node-i
 [GitHub repository with commits, requirements, and instructions.]
 
 ## 4. Video  
-[Video link and structure.]
+Video link: https://youtu.be/yPhMmcoyTOU?si=-lw_l4E65B-cToCa
 
 ## 5. Project Management  
 - [Weekly 4: 2025‐02‐18](Weekly-4)

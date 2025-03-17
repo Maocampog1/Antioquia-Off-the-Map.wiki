@@ -59,8 +59,11 @@ https://www.figma.com/design/SGVhRLMI9eNLjxadOE6Rgq/Antioquia-Off-The-Map?node-i
 
 ## 3. Repository  
 
+1. [`requirements.txt`](https://github.com/Maocampog1/Antioquia-Off-the-Map/blob/main/requirements.txt) generated with [`pipreqs`](https://pypi.org/project/pipreqs/) and added optional requirements like django-tailwind[reload].
 
-[GitHub repository with commits, requirements, and instructions.]
+2. [`README.md`](https://github.com/Maocampog1/Antioquia-Off-the-Map/blob/main/README.md) with running and installation instructions.
+
+3. [`Repository Code Page`](https://github.com/Maocampog1/Antioquia-Off-the-Map) with all the code and commits.
 
 ## 4. Video  
 Video link: https://youtu.be/yPhMmcoyTOU?si=-lw_l4E65B-cToCa

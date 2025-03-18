@@ -34,6 +34,7 @@
 
 ## Activities
 
+### Sprint 1
 1. [Team Members](Team-Members)
 2. [Product Vision Board](Product-Vision-Board)
 3. [Information Gathering](Information-Gathering)
@@ -42,6 +43,8 @@
 6. [Functional Requirements](Functional-Requirements)
 7. [Domain Model](Domain-Model)
 8. [Elevator Pitch](Elevator-Pitch)
+
+### Sprint 2
 9. [High Level Diagram](High-Level-Diagram)
 10. [Deployment Diagram](Deployment-Diagram)
 11. [Component Diagram](Component-Diagram)

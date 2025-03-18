@@ -47,5 +47,5 @@
 11. [Component Diagram](Component-Diagram)
 12. [Data Model](Data-Model)
 13. [Mockup](mockup)
-14. [Elevator pitch ll](Elevator pitch ll)
+14. [Elevator pitch ll](Elevator-pitch-ll)
 

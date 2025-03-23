@@ -26,14 +26,15 @@ This week I worked on finishing polishing my pitch and trying to learn it well, 
 Maybe all of us, or well more than all of us, had some difficulties with the diagrams, but we managed to solve everything in time.
 
 # Santiago Gomez  
-## What did you do last week?
 
+## What did you do last week?  
+Last week, we finished Sprint 2, including the deliverable and the review. My task was to ensure that the code and the deliverable were consistent, the wiki was complete, and the documentation was well-prepared.  
 
-## What will you do this week?
+## What will you do this week?  
+I will finish the code, complete my requirement, and work on the web application's styling. I will also bring the Figma mockup into our project, ensuring it follows the brand kit.  
 
-
-## Is there an obstacle?
-
+## Is there an obstacle?  
+The public transportation option required for my task is challenging to implement between municipalities. In the past weekly update, I mentioned that I would try to scrape this information, but this is illegal, and the app needed to obtain it is too expensive.  
 
 
 # Camilo Salazar  

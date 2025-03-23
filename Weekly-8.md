@@ -39,9 +39,10 @@ The public transportation option required for my task is challenging to implemen
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week, I completed my assigned requirement and updated the README.
 
 ## What will you do this week?
-
+This week, I will meet with my team to discuss the next steps for the project.
 
 ## Is there an obstacle? 
+We encountered an issue with the Google Maps API, which prevented us from using it to retrieve toll costs. As a result, we had to find an alternative solution.

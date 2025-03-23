@@ -15,13 +15,15 @@ One obstacle we encountered while creating the diagrams was that many online too
 # Juan Esteban Alzate  
 ## What did you do last week?  
 
+Last week we all worked on deliverable 2 and everyone met their assigned requirements
 
 ## What will you do this week?  
 
+This week I worked on finishing polishing my pitch and trying to learn it well, in addition to seeing if I can improve the code of my functionality a little more
 
 ## Is there an obstacle?  
 
-
+Maybe all of us, or well more than all of us, had some difficulties with the diagrams, but we managed to solve everything in time.
 
 # Santiago Gomez  
 ## What did you do last week?

@@ -12,13 +12,13 @@
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
-
+We finished Deliverable 2 and presented the second sprint. Additionally, we started planning which requirements we will implement for Sprint 3.
 
 ## What will you do this week?  
-
+I will learn more about login systems in Django since I haven't implemented one in Django before, and I'm not sure if there's an "easy" way to do it.
 
 ## Is there an obstacle?  
-
+I haven't worked on a login system in a long time, but with all the resources available online, I feel confident that I'll do a good job.
 
 # Santiago Gómez  
 

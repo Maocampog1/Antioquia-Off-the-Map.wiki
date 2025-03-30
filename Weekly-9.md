@@ -35,9 +35,10 @@ My knowledge of UI/UX and brand kits is minimal, so I need to learn a lot in ord
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week, we had a meeting to plan our tasks for this sprint, prioritizing the most important requirements.
 
 ## What will you do this week?
-
+This week, I will focus on working on Deliverable 3 and aim to complete it before the next weekly meeting.
 
 ## Is there an obstacle? 
+None.

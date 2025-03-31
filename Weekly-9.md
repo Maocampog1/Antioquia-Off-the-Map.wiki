@@ -1,14 +1,14 @@
 
 # Maria Alejandra Ocampo  
-## What did you do last week?
 
+## What did you do last week?  
+I finished reviewing whether the diagrams matched the code I had written, specifically my functionality. Then, we met for the retrospective, and we also had the planning meeting for Sprint 3.  
 
-## What will you do this week?
+## What will you do this week?  
+This week is crucial for finalizing the planning. We're still figuring out how to implement the data analysis part in our code, so we'll also focus on brainstorming and sharing ideas.  
 
-
-## Is there an obstacle?
-
-
+## Is there an obstacle?  
+In this sprint, the focus is more on design, and I don't consider myself very strong in that area since I'm not very detail-oriented. Looking at the Excel file, I noticed that one of the professor’s recommendations is to ensure consistency in button design, which I hadn’t really considered before. So, I’ll start being more mindful of that.
 
 # Juan Esteban Alzate  
 ## What did you do last week?  

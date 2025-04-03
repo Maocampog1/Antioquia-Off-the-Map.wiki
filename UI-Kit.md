@@ -4,7 +4,7 @@
 ![image](https://github.com/user-attachments/assets/e0323c18-d9ae-47b8-a543-9579a4095df3)
 
 ## Slogan
-![image](https://github.com/user-attachments/assets/0c5bda5e-aee5-40c4-a46c-0486d264fcfb)
+![image](https://github.com/user-attachments/assets/c4ca69fd-2990-49e2-863e-3bd955c2f95c)
 
 
 ## Color Palette

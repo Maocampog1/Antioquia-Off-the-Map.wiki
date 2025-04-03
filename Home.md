@@ -54,4 +54,5 @@
 
 ### Sprint 3
 15. [UI Kit](UI-Kit)
+16. [Usability Principles](Usability-principles)
 

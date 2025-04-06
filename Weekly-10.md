@@ -13,14 +13,14 @@ Honestly, I’ve never worked with Data Analysis before, and the term sounds a b
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
-
+last week I learned and started the registration and login requirement in which I have learned that django makes it easy for us to do many things in this section since it comes predisposed for this kind of functionalities.
 
 ## What will you do this week?  
-
+I will finish the login and register requirements so that my colleagues can start working on their requirements and I will also correct and improve the component diagram for the next deliverable.
 
 ## Is there an obstacle?  
 
-
+maybe it's my first time implementing a login and register in django, but I see it as an opportunity to learn more about the framework.
 
 # Santiago Gomez  
 ## What did you do last week?

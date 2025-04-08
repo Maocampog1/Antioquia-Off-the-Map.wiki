@@ -35,9 +35,10 @@ maybe it's my first time implementing a login and register in django, but I see 
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week, I worked on the planning for this sprint.
 
 ## What will you do this week?
-
+This week, I will focus on my requirement and also contribute to the deliverable.
 
 ## Is there an obstacle? 
+None.

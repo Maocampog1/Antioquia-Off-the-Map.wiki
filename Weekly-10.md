@@ -24,13 +24,13 @@ maybe it's my first time implementing a login and register in django, but I see 
 
 # Santiago Gomez  
 ## What did you do last week?
-
+Last week, we finished the sprint planning for sprint 3 and continue working o UI/UX principles, also starting muy requirement.
 
 ## What will you do this week?
-
+Continue working on my requirement, the focus on the user reviews and interaction.
 
 ## Is there an obstacle?
-
+None.
 
 
 # Camilo Salazar  

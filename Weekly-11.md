@@ -35,9 +35,10 @@ Once again, our knowledge of UI/UX is a challenge. After a review by an expert, 
 
 # Camilo Salazar  
 ## What did you do last week?
-
+This week, I’ll be working on my assigned requirement and the diagrams I’m responsible for. My goal is to complete everything before the vacation break.
 
 ## What will you do this week?
-
+This week i will work on my requirement, and also on the diagrams assigned to me, with the goal of finishing before we go to vacations
 
 ## Is there an obstacle? 
+Not really.

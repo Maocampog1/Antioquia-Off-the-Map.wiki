@@ -20,14 +20,16 @@ Yeah, honestly there is. I've been doing some research because I got really worr
 
 
 
-# Santiago Gomez  
-## What did you do last week?
+# Santiago Gomez
 
+## What did you do last week?
+Last week, I worked on the brand kit, rethinking the logo and the project name, defining the color palette and fonts, and applying both to the web application.
 
 ## What will you do this week?
-
+I will continue working on the requirements, supporting my teammates with theirs, handling the technical aspects of merging them, and working on the user system.
 
 ## Is there an obstacle?
+Once again, our knowledge of UI/UX is a challenge. After a review by an expert, we identified several areas for improvement.
 
 
 

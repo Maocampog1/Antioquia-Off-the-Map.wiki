@@ -11,14 +11,14 @@ Yeah, honestly there is. I've been doing some research because I got really worr
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
-
+Last week, we talked about the logo and the brand identity. We discussed how we could represent Antioquia in a better way through the design.
 
 ## What will you do this week?  
-
+This week, I worked on the login and register system. I also reviewed the mockups and corrected the component diagram.
 
 ## Is there an obstacle?  
 
-
+Yes, the main obstacle was that this is my first time building a login and register system. I had to learn more about Tailwind and develop some new skills to make it look and work properly.
 
 # Santiago Gomez
 

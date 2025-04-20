@@ -35,6 +35,8 @@ Universidad EAFIT Página 1 / 3
 GenMyModel and adhere to the graphical notation rules for RDSs. Accompany the model with a data
 dictionary in which all elements of the data model are listed and briefly described. Indicate explicitly
 (with text or in the diagram itself) what changes were made (if any).]
+![image](https://github.com/user-attachments/assets/d52db809-dae6-4443-9421-f46e6135a111)
+
 
 # 2. Corporate Image
 [Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an

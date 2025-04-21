@@ -20,6 +20,8 @@ achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensur
 the graphical notation standards of UML. For each node, detail the technologies to be used, including
 names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram
 itself) what changes were made (if any).]
+![despliegue2 0](https://github.com/user-attachments/assets/43345b73-87b5-4ed8-b8d9-4859a1c58e96)
+
 
 ## 1.2. Component Diagram
 [Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts

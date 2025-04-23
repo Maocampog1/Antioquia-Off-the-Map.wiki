@@ -81,10 +81,10 @@ responsible individuals.]
 to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be
 recorded. Follow-up activities with project managers should be participated in and recorded.]
 
-- [Weekly 9: 2025‐04‐1](Weekly-9)
-- [Weekly 10: 2025‐04‐8](Weekly-10)
-- [Weekly 11: 2025‐04‐22](Weekly-11)
-- [Weekly 12: 2025‐04‐22](Weekly-12)
+- [Weekly 8: 2025‐04‐1](Weekly-9)
+- [Weekly 9: 2025‐04‐8](Weekly-10)
+- [Weekly 10: 2025‐04‐22](Weekly-11)
+- [Weekly 11: 2025‐04‐22](Weekly-12)
 
 ## 5.3. Retrospective
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to

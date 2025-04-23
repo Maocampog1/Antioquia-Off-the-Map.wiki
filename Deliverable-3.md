@@ -82,7 +82,7 @@ to do this week? Are there any obstacles in the way?). Meetings with the Product
 recorded. Follow-up activities with project managers should be participated in and recorded.]
 
 - [Weekly 8: 2025‐04‐1](Weekly-08)
-- [Weekly 9: 2025‐04‐8](Weekly-10)
+- [Weekly 9: 2025‐04‐8](Weekly-09)
 - [Weekly 10: 2025‐04‐22](Weekly-11)
 - [Weekly 11: 2025‐04‐22](Weekly-12)
 

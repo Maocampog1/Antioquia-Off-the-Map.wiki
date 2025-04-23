@@ -57,6 +57,7 @@ and their respective parameters.]
 Add the link to the video, ensuring access (YouTube, Vimeo).
 - All members must appear at some point in the video.
 - Length of the video: 00:04:00 to 00:05:00 minutes.
+Link: https://youtu.be/U8uqoV_C1jg?si=DSVYHr2C_gavrMv8
 
 ### Video structure:
 1. Pitch, presented by ONE of the members [00:01:00 minute].
@@ -80,10 +81,9 @@ responsible individuals.]
 to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be
 recorded. Follow-up activities with project managers should be participated in and recorded.]
 - [Weekly 8: 2025‐03‐25](Weekly-8)
-- [Weekly 9: 2025‐03‐1](Weekly-9)
+- [Weekly 9: 2025‐04‐1](Weekly-9)
 - [Weekly 10: 2025‐04‐8](Weekly-10)
 - [Weekly 11: 2025‐04‐22](Weekly-11)
-
 
 ## 5.3. Retrospective
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to

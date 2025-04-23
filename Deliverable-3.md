@@ -75,6 +75,8 @@ minute].
 ## 5.1. Backlog
 [Requirements in the requested structure and with acceptance criteria, updated status, tasks and
 responsible individuals.]
+![image](https://github.com/user-attachments/assets/c982ccad-c7fe-4ea3-946b-6e9b9e72903f)
+Link Backlog: https://github.com/users/Maocampog1/projects/3/views/1
 
 ## 5.2. Weekly Meetings
 [Record weekly meetings (each student should answer: What did you do last week? What are you going

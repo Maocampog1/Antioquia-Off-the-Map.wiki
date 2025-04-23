@@ -57,6 +57,7 @@ and their respective parameters.]
 Add the link to the video, ensuring access (YouTube, Vimeo).
 - All members must appear at some point in the video.
 - Length of the video: 00:04:00 to 00:05:00 minutes.
+
 Link: https://youtu.be/U8uqoV_C1jg?si=DSVYHr2C_gavrMv8
 
 ### Video structure:
@@ -76,6 +77,7 @@ minute].
 [Requirements in the requested structure and with acceptance criteria, updated status, tasks and
 responsible individuals.]
 ![image](https://github.com/user-attachments/assets/c982ccad-c7fe-4ea3-946b-6e9b9e72903f)
+
 Link Backlog: https://github.com/users/Maocampog1/projects/3/views/1
 
 ## 5.2. Weekly Meetings

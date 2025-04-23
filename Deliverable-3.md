@@ -96,10 +96,4 @@ do (best practices)? What should we start doing (process improvements)? What sho
 (process problems and bottlenecks)?]
 - [Retrospective 3](./Retrospective_3)
 
-# 6. Sprint Review
-1. Pitch from a single team member.
-2. Demo of functionality by members, they must be the most representative of the problem. Present the
-requirements developed for this Sprint, remembering that they must be those of greatest value to the final
-product.
 
-**Note:** Review is made during class time.

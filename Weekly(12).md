@@ -10,8 +10,6 @@ This week we need to finish polishing the delivery, record the videos, and talk 
 We're feeling a bit stressed about the design since we don't really consider ourselves good at using tools that can help make the page look better.
 
 
-Let me know if you want it a bit more professional or even simpler!
-
 # Juan Esteban Alzate  
 ## What did you do last week?  
 

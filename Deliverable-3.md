@@ -225,21 +225,9 @@ In the README file, include instructions for running the program, along with any
 and their respective parameters.]
 
 # 4. Video
-Add the link to the video, ensuring access (YouTube, Vimeo).
-- All members must appear at some point in the video.
-- Length of the video: 00:04:00 to 00:05:00 minutes.
 
 Link: https://youtu.be/U8uqoV_C1jg?si=DSVYHr2C_gavrMv8
 
-### Video structure:
-1. Pitch, presented by ONE of the members [00:01:00 minute].
-   - Team members
-   - Project name
-   - Problem
-   - Solution
-   - Where you are and where you want to go.
-2. Brief explanation (but not reading) of the requirements addressed for this delivery [00:01:00
-minute].
 3. Evidence of compliance with planned requirements for this iteration [00:02:00 minutes].
 4. Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].
 

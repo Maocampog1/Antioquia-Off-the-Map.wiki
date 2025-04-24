@@ -34,11 +34,7 @@ view should highlight the project's integration aspects. Develop this diagram us
 diagram itself) what changes were made (if any).]
 
 ## 1.3. Data Model
-[Improve your Relational Database Model (RDS). This diagram should be designed using
-Universidad EAFIT Página 1 / 3
-GenMyModel and adhere to the graphical notation rules for RDSs. Accompany the model with a data
-dictionary in which all elements of the data model are listed and briefly described. Indicate explicitly
-(with text or in the diagram itself) what changes were made (if any).]
+
 ![image](https://github.com/user-attachments/assets/18ae3bd5-2571-43ab-8d77-79d99d44b416)
 
 ##  What changed

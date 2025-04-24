@@ -14,13 +14,10 @@
 
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
-[Improve your Deployment Diagram by considering the requirements of this sprint. This diagram
-illustrates the integration of various system elements, including software, hardware, and networks, to
-achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensuring strict adherence to
-the graphical notation standards of UML. For each node, detail the technologies to be used, including
-names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram
-itself) what changes were made (if any).]
-![c19b76d4-2fd5-44eb-9107-9fdace500945](https://github.com/user-attachments/assets/bdec8cdb-30c0-4a8f-86b8-6d55a4d56943)
+
+![c21d57b5-80e4-48b6-a7b9-5ac72d6d91b8](https://github.com/user-attachments/assets/2cc6613e-2e34-48bf-be10-9e138675613e)
+
+
 
 
 

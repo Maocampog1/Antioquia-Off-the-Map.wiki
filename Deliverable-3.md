@@ -27,6 +27,9 @@
 
 ## 1.2. Component Diagram
 
+![image](https://github.com/user-attachments/assets/68ec1061-ed13-4f0d-94fd-fad068b60578)
+
+
 ##  What changed
 The main update in this sprint was the alignment of functional requirement names in the component diagram to match those used in the codebase, improving traceability and integration.
 
@@ -38,7 +41,6 @@ FR06 (user review) was moved from the User module to Destination.
 
 FR13 (promotion system for less-visited towns) was moved from Statistics to Destination.
 
-System pages like the landing page and experience search page were explicitly added, enhancing architectural clarity.
 
 ## 1.3. Data Model
 

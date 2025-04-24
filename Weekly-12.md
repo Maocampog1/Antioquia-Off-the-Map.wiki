@@ -12,14 +12,14 @@ We're feeling a bit stressed about the design since we don't really consider our
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
-
+Last week the login system was finished with more comments and i worked on the warnings mensagges of the page, we also talk about the brandkit and we were cheking new ideas for a logo
 
 ## What will you do this week?  
-
+ I will polish my diagram component and do the new logo and develop the new brandkit on cavas
 
 ## Is there an obstacle?  
 
-
+Not really this week was a really pacefull week
 
 # Santiago Gomez
 

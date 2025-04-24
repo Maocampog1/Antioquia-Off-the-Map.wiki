@@ -1,6 +1,3 @@
-Claro, aquí va una versión en inglés super chill, como si la estuvieras contando en una reunión relajada con tu equipo:
-
----
 
 ### What should we continue to do (best practices)?
 

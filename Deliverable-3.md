@@ -26,12 +26,19 @@
 
 
 ## 1.2. Component Diagram
-[Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts
-the software modules and their dependency relationships. Enhance the diagram by including a general
-architectural overview and providing descriptions for each module. Remember that the implementation
-view should highlight the project's integration aspects. Develop this diagram using draw.io, GenMyModel
-(or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with text or in the
-diagram itself) what changes were made (if any).]
+
+##  What changed
+The main update in this sprint was the alignment of functional requirement names in the component diagram to match those used in the codebase, improving traceability and integration.
+
+The "Municipality" component was renamed to "Destination" to reflect its broader functionality beyond municipalities, now including experiences, toll cost information, and maps.
+
+A new page, “De viajero a viajero”, was created to support user-generated travel content. Additionally, some functionalities were redistributed for better cohesion:
+
+FR06 (user review) was moved from the User module to Destination.
+
+FR13 (promotion system for less-visited towns) was moved from Statistics to Destination.
+
+System pages like the landing page and experience search page were explicitly added, enhancing architectural clarity.
 
 ## 1.3. Data Model
 

@@ -35,9 +35,10 @@ There may be merge conflicts, especially in the database, but nothing unmanageab
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week, I worked on updating the data diagram to ensure it perfectly matches the structure of our Django models.
 
 ## What will you do this week?
-
+This week, I’ll focus on preparing my pitch and contributing to the presentation for Thursday.
 
 ## Is there an obstacle? 
+I would like to deliver the pitch in English, but I'm facing some challenges with speaking fluently.

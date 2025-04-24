@@ -217,19 +217,16 @@ isotype, logotype, logo, etc.), the Slogan, and screenshots of the main interfac
 is evident that the elements of your brand identity are already integrated].
 
 # 3. Repository
-[Update the GitHub repository with commits from each team member. Ensure that each commit includes
-descriptive and clear comments.
-In the requirements.txt file, list all required libraries that need to be installed before executing the
-program.
-In the README file, include instructions for running the program, along with any necessary commands
-and their respective parameters.]
+1. [`requirements.txt`](https://github.com/Maocampog1/Antioquia-Off-the-Map/blob/main/requirements.txt) generated with [`pipreqs`](https://pypi.org/project/pipreqs/) and added optional requirements like django-tailwind[reload].
+
+2. [`README.md`](https://github.com/Maocampog1/Antioquia-Off-the-Map/blob/main/README.md) with running and installation instructions.
+
+3. [`Repository Code Page`](https://github.com/Maocampog1/Antioquia-Off-the-Map) with all the code and commits.
 
 # 4. Video
 
 Link: https://youtu.be/U8uqoV_C1jg?si=DSVYHr2C_gavrMv8
 
-3. Evidence of compliance with planned requirements for this iteration [00:02:00 minutes].
-4. Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].
 
 # 5. Project Management
 ## 5.1. Backlog

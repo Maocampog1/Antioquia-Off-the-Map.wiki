@@ -17,7 +17,7 @@
 
 ![c21d57b5-80e4-48b6-a7b9-5ac72d6d91b8](https://github.com/user-attachments/assets/2cc6613e-2e34-48bf-be10-9e138675613e)
 
-# Changes Made in This Sprint
+# What changed
 
 - The main modification in this sprint was focused on the database layer, where two new tables were added: TravelerCategory and TravelerPost. These tables support new functionalities related to categorizing and displaying posts made by travelers, enhancing the user-generated content capabilities of the system.
 

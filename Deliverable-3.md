@@ -245,16 +245,11 @@ minute].
 
 # 5. Project Management
 ## 5.1. Backlog
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and
-responsible individuals.]
 ![image](https://github.com/user-attachments/assets/c982ccad-c7fe-4ea3-946b-6e9b9e72903f)
 
 Link Backlog: https://github.com/users/Maocampog1/projects/3/views/1
 
 ## 5.2. Weekly Meetings
-[Record weekly meetings (each student should answer: What did you do last week? What are you going
-to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be
-recorded. Follow-up activities with project managers should be participated in and recorded.]
 
 - [Weekly 9: 2025‐04‐1](Weekly9)
 - [Weekly 10: 2025‐04‐8](Weekly(10))
@@ -262,9 +257,6 @@ recorded. Follow-up activities with project managers should be participated in a
 - [Weekly 12: 2025‐04‐22](Weekly(12))
 
 ## 5.3. Retrospective
-[Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to
-do (best practices)? What should we start doing (process improvements)? What should we stop doing
-(process problems and bottlenecks)?]
 - [Retrospective 3](./Retrospective_3)
 
 

@@ -219,9 +219,26 @@
 
 
 # 2. Corporate Image
-[Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an
-isotype, logotype, logo, etc.), the Slogan, and screenshots of the main interfaces of the product in which it
-is evident that the elements of your brand identity are already integrated].
+
+## Main logo
+
+![image](https://github.com/user-attachments/assets/e9995832-8a3b-465b-acd5-d2609e408b38)
+
+## Slogan
+
+![image](https://github.com/user-attachments/assets/1b31e25f-a78c-4d59-a196-bc5ffd299f74)
+
+## Brand identity
+
+![image](https://github.com/user-attachments/assets/a0d0bbca-ddec-4bbe-b58a-1138c6ead5ea)
+
+![image](https://github.com/user-attachments/assets/3565037a-1e3e-403f-8bff-a6daa8726b4c)
+
+![image](https://github.com/user-attachments/assets/f63a5ba3-b97d-4016-9e6d-d9cf8a9933d4)
+
+## Brandkit's link
+
+- https://www.canva.com/design/DAGhY8KihkE/jC5K7QKPYJc-obDBHIWmXQ/edit
 
 # 3. Repository
 1. [`requirements.txt`](https://github.com/Maocampog1/Antioquia-Off-the-Map/blob/main/requirements.txt) generated with [`pipreqs`](https://pypi.org/project/pipreqs/) and added optional requirements like django-tailwind[reload].

@@ -21,7 +21,7 @@
 
 - The main modification in this sprint was focused on the database layer, where two new tables were added: TravelerCategory and TravelerPost. These tables support new functionalities related to categorizing and displaying posts made by travelers, enhancing the user-generated content capabilities of the system.
 
-- Additionally, visual improvements were implemented by adding missing logos to the interface, which contribute to a more professional and cohesive visual identity for the website.
+- Additionally, visual improvements were implemented by adding the missing logos to the deployment diagram, which contributes to a more professional and cohesive representation of the system's architecture.
 
 
 

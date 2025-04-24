@@ -21,15 +21,16 @@ We're feeling a bit stressed about the design since we don't really consider our
 
 
 
-# Santiago Gomez  
-## What did you do last week?
+# Santiago Gomez
 
+## What did you do last week?
+Last week, I finished the functionality of my requirement, proposed an idea for the new project logo, and reviewed all the usability principles discussed in class.
 
 ## What will you do this week?
-
+This week, I will style my requirement and my teammate Male's requirement. I will ask all my teammates how they envision their requirements and try to implement them in the code. Additionally, based on the recommendations from Sebastián, a potential user of our app, I will create a plan to implement those suggestions during Sprint 4.
 
 ## Is there an obstacle?
-
+There may be merge conflicts, especially in the database, but nothing unmanageable.
 
 
 # Camilo Salazar  

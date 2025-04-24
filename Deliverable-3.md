@@ -37,7 +37,178 @@ Universidad EAFIT Página 1 / 3
 GenMyModel and adhere to the graphical notation rules for RDSs. Accompany the model with a data
 dictionary in which all elements of the data model are listed and briefly described. Indicate explicitly
 (with text or in the diagram itself) what changes were made (if any).]
-![image](https://github.com/user-attachments/assets/d52db809-dae6-4443-9421-f46e6135a111)
+![image](https://github.com/user-attachments/assets/18ae3bd5-2571-43ab-8d77-79d99d44b416)
+
+##  What changed
+
+- Eliminated fields profile_picture and preferences from table User, because we are now using the dfault django user system.
+- Changed the comment field type; from Varchar, to Text field, and the image field is now created_at with datetime field.
+- Created table TravelerCategory, with id as primary key, and the field name (type varchar(50)).
+- Created table TravelerCategory_has_TravelerPost. Is a table for a many to many relation, between TravelerCategory and TravelerPost.
+- Created table TravelerPost. With the fields id as primary key, user, as a foreign key from the table user, title  (type Varchar(200)), content (type Text(300), image (type image), image2 (type image), image3 (type image), created_at (type datetime), and municipality as a foreign key from the table municipality.
+
+---
+
+##  Data dictionary
+
+###  User
+
+| #  | Column   | Data type | Description                                      |
+|----|----------|-----------|--------------------------------------------------|
+| 1  | id       | int       | Unique identifier of the user.                   |
+| 2  | name     | varchar   | Name of the user.                                |
+| 3  | email    | varchar   | Used for login and communication.                |
+| 4  | password | varchar   | Hashed password, not stored as plain-text.       |
+
+---
+
+###  Municipality
+
+| #  | Column      | Data type | Description                                  |
+|----|-------------|-----------|----------------------------------------------|
+| 1  | id          | int       | Unique municipality identifier.              |
+| 2  | name        | varchar   | Name of the municipality.                    |
+| 3  | description | varchar   | Description of the municipality.             |
+| 4  | category    | varchar   | Category (legacy field, now many-to-many).   |
+| 5  | location    | varchar   | Geographical region in Antioquia.            |
+| 6  | image       | varchar   | Cover image URL.                             |
+
+---
+
+###  Municipality_has_Category
+
+| #  | Column          | Data type | Description                |
+|----|------------------|-----------|----------------------------|
+| 1  | Municipality_id  | int       | FK to Municipality.        |
+| 2  | Category_id      | int       | FK to Category.            |
+
+---
+
+###  Category
+
+| #  | Column | Data type | Description              |
+|----|--------|-----------|--------------------------|
+| 1  | id     | int       | Unique category ID.      |
+| 2  | name   | varchar   | Category name (e.g. Rural, Adventure). |
+
+---
+
+###  Event
+
+| #  | Column        | Data type | Description                          |
+|----|----------------|-----------|--------------------------------------|
+| 1  | id            | int       | Unique event ID.                     |
+| 2  | name          | varchar   | Name of the event.                   |
+| 3  | date          | date      | Event date.                          |
+| 4  | location      | varchar   | Place within the municipality.       |
+| 5  | description   | varchar   | Event details.                       |
+| 6  | event_type    | varchar   | Event category.                      |
+| 7  | Municipality_id | int     | FK to Municipality.                  |
+
+---
+
+###  Restaurant
+
+| #  | Column        | Data type | Description                      |
+|----|---------------|-----------|----------------------------------|
+| 1  | id            | int       | Unique restaurant ID.            |
+| 2  | name          | varchar   | Name of the restaurant.          |
+| 3  | location      | varchar   | Location inside the municipality.|
+| 4  | price_range   | varchar   | Price range ($ - $$$).           |
+| 5  | cuisine_type  | varchar   | Type of cuisine served.          |
+| 6  | contact_info  | varchar   | Phone, email, or web link.       |
+| 7  | Municipality_id | int     | FK to Municipality.              |
+
+---
+
+###  Accommodation
+
+| #  | Column              | Data type | Description                          |
+|----|---------------------|-----------|--------------------------------------|
+| 1  | id                  | int       | Unique accommodation ID.             |
+| 2  | name                | varchar   | Accommodation name.                  |
+| 3  | address             | varchar   | Address of the lodging.              |
+| 4  | accommodation_type  | varchar   | Hotel, hostel, rural, etc.           |
+| 5  | website             | varchar   | Website link.                        |
+| 6  | Municipality_id     | int       | FK to Municipality.                  |
+
+---
+
+###  Activity
+
+| #  | Column        | Data type | Description                        |
+|----|---------------|-----------|------------------------------------|
+| 1  | id            | int       | Unique activity ID.                |
+| 2  | name          | varchar   | Activity name.                     |
+| 3  | image         | varchar   | Visual representation.             |
+| 4  | description   | varchar   | Details of the activity.           |
+| 5  | Municipality_id | int     | FK to Municipality.                |
+
+---
+
+###  Toll
+
+| #  | Column        | Data type | Description                        |
+|----|---------------|-----------|------------------------------------|
+| 1  | id            | int       | Unique toll ID.                    |
+| 2  | description   | varchar   | Description or location of toll.  |
+| 3  | Municipality_id | int     | FK to Municipality.                |
+
+---
+
+###  Review
+
+| #  | Column        | Data type | Description                       |
+|----|---------------|-----------|-----------------------------------|
+| 1  | id            | int       | Unique review ID.                 |
+| 2  | rating        | int       | Rating score (1 to 5).            |
+| 3  | comment       | varchar   | Short review from user.           |
+| 4  | created_at    | datetime  | Timestamp of review.              |
+| 5  | Municipality_id | int     | FK to Municipality.               |
+| 6  | User_id       | int       | FK to User.                       |
+
+---
+
+###  TravelerPost
+
+| #  | Column         | Data type | Description                       |
+|----|----------------|-----------|-----------------------------------|
+| 1  | id             | int       | Unique post ID.                   |
+| 2  | user           | int       | FK to User.                       |
+| 3  | title          | varchar   | Title of the post.                |
+| 4  | content        | text      | Main content of the post.         |
+| 5  | image/image2/3 | varchar   | Attached images.                  |
+| 6  | created_at     | datetime  | Creation timestamp.               |
+| 7  | Municipality_id | int      | FK to Municipality.               |
+
+---
+
+###  TravelerCategory
+
+| #  | Column | Data type | Description                 |
+|----|--------|-----------|-----------------------------|
+| 1  | id     | int       | Unique category ID.         |
+| 2  | name   | varchar   | Category name (e.g. Foodie).|
+
+---
+
+###  TravelerCategory_has_TravelerPost
+
+| #  | Column              | Data type | Description                  |
+|----|----------------------|-----------|------------------------------|
+| 1  | TravelerCategory_id  | int       | FK to TravelerCategory.      |
+| 2  | TravelerPost_id      | int       | FK to TravelerPost.          |
+
+---
+
+###  Report
+
+| #  | Column      | Data type | Description                      |
+|----|-------------|-----------|----------------------------------|
+| 1  | id          | int       | Unique report ID.                |
+| 2  | report_type | varchar   | Type of issue flagged.           |
+| 3  | status      | varchar   | Status of the report.            |
+| 4  | User_id     | int       | FK to User who made the report.  |
 
 
 # 2. Corporate Image

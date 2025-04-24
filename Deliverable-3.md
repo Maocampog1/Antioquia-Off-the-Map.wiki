@@ -31,15 +31,15 @@
 
 
 ##  What changed
--The main update in this sprint was the alignment of functional requirement names in the component diagram to match those used in the codebase, improving traceability and integration.
+- The main update in this sprint was the alignment of functional requirement names in the component diagram to match those used in the codebase, improving traceability and integration.
 
--The "Municipality" component was renamed to "Destination" to reflect its broader functionality beyond municipalities, now including experiences, toll cost information, and maps.
+- The "Municipality" component was renamed to "Destination" to reflect its broader functionality beyond municipalities, now including experiences, toll cost information, and maps.
 
--A new page, “De viajero a viajero”, was created to support user-generated travel content. Additionally, some functionalities were redistributed for better cohesion:
+- A new page, “De viajero a viajero”, was created to support user-generated travel content. Additionally, some functionalities were redistributed for better cohesion:
 
--FR06 (user review) was moved from the User module to Destination.
+- FR06 (user review) was moved from the User module to Destination.
 
--FR13 (promotion system for less-visited towns) was moved from Statistics to Destination.
+- FR13 (promotion system for less-visited towns) was moved from Statistics to Destination.
 
 
 ## 1.3. Data Model

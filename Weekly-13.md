@@ -31,9 +31,10 @@ Yeah, the biggest problem is time. We’re kind of racing against the clock and 
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week, I made sure the data diagram was accurate and aligned with our models. I also prepared for both the pitch and the presentation.
 
 ## What will you do this week?
-
+This week, I will meet with my team to plan the tasks for the upcoming sprint and define our priorities.
 
 ## Is there an obstacle? 
+Yes — some requirements are a bit ambiguous, so we need to clarify them as a team and decide how to implement them effectively.

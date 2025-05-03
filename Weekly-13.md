@@ -7,14 +7,16 @@ This week was more about planning before the final sprint. We had a meeting to t
 
 ## Is there an obstacle?
 Yeah, the biggest problem is time. We’re kind of racing against the clock and there's still a lot to do. It's a bit overwhelming, but we’re hoping to get everything done and make this a great final delivery. We really want to finish the course feeling proud of everything we learned.
+
 # Juan Esteban Alzate  
 ## What did you do last week?  
-
+Last week, we discussed the next sprint and assigned the functional requirements. I was tasked with implementing the offensive message filter, along with a few other small tasks.
 
 ## What will you do this week?  
-
+This week, I will make significant progress on that requirement, getting it almost ready for both municipal comments and posts.
 
 ## Is there an obstacle?  
+I didn’t have much difficulty with it.
 
 
 

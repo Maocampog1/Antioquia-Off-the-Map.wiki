@@ -20,14 +20,16 @@ I didn’t have much difficulty with it.
 
 
 
-# Santiago Gomez  
-## What did you do last week?
+# Santiago Gómez
 
+## What Did You Do Last Week?
+Last week, we completed and presented Sprint 3, including all the requirements we worked on. We also focused on applying the best styling possible based on the recommendations from the guest teacher.
 
-## What will you do this week?
+## What Will You Do This Week?
+Plan Sprint 4, review the requirements, and assign tasks to each team member. This includes incorporating the recommendations from both the teacher and Sebastián, our potential user.
 
-
-## Is there an obstacle?
+## Is There an Obstacle?
+The final stage of the project is quite challenging — our goal is to be satisfied with the result and deliver the best possible version of the project.
 
 
 

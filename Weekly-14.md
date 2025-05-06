@@ -1,12 +1,18 @@
 
-# Maria Alejandra Ocampo  
+
+# Maria Alejandra Ocampo
+
 ## What did you do last week?
 
+Last week was quite productive. I developed my functionality, added a new municipality, and reviewed the copyright section for all the images of the restaurants in the municipalities.
 
 ## What will you do this week?
 
+This week, I need to polish the requirements and work on the final deliverable.
 
 ## Is there an obstacle?
+
+We still don't know how to handle the deployment, and it's a bit concerning.
 
 
 

@@ -69,23 +69,23 @@
 
 | Comment/Observation | Possible improvement actions | Improvement implementation |
 |----------------------|------------------------------|-----------------------------|
-| "I can't use the app since I don't speak English" | Add translation strings for Spanish | No |
-| "I don't understand what to do when I register..." | Add clearer instructions at the prompt, add a call to action that invites the user to enter something and add the home page to the top navigation bar. | Yes |
-| "I can't add exact quantities of what I have" | Add the possibility to easily manage the quantities of the ingredients | Yes |
-| "If I add things that are not food to the kitchen..." | Configure the model to be more accurate with the ingredients and verify that it is food or not. | No |
-| "In some cases, it may not be obvious..." | Add a "Generate Recipe" section to the main menu in addition to the logo redirect | Yes |
-| "If the ingredient list is already too long..." | Sort the ingredients in descending order by time | Yes |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 ---
 
 ## Future work
 
-- A more optimal pre-trained model of recipe generation can be implemented.
-- Allow users to mark recipes or ingredients as favorites.
-- Improve UX/UI for a branded experience, with better guidance and information.
-- Implement advanced and accurate analytics using behavioral algorithms.
-- Translate the platform to different languages.
-- Use the last kitchen update timestamp to schedule reminders.
+- 
+- 
+- 
+- 
+- 
+- 
 
 ---
 
@@ -105,7 +105,7 @@
 ## Project management
 
 ### Backlog
-- [Sprint backlog](https://github.com/users/alejoriosm04/projects/1/views/3?filterQuery=iteration%3A%22Iteration+4%22)
+- [Sprint backlog](https://github.com/users/Maocampog1/projects/3/views/1?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=166856519&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=Labels)
 
 ### Weekly Meetings
 - Weekly 12: 2024-04-23  

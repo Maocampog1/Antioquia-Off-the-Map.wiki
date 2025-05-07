@@ -29,13 +29,13 @@ actually not really :)
 
 # Santiago Gomez  
 ## What did you do last week?
-
+Last week I worked in the details that Sebastian and the teacher recommend us, like visual elements or scrolling. Finally I worked in my final requirement of the project.
 
 ## What will you do this week?
-
+Start with deliverable 4, the template on the wiki and the part of the requirements developed.
 
 ## Is there an obstacle?
-
+Not really.
 
 
 # Camilo Salazar  

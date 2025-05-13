@@ -51,3 +51,83 @@
 | FR22 | The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. | No |
 | FR23 | The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. | No |
 | FR24 | The system could provide the user with the ability to access his user profile. | In progress |
+
+
+# System design
+
+## Deployment View
+
+Deployment Diagram illustrating how the different elements of the system (physical product, software, hardware, networks) are integrated to provide the required functionality.
+Include the technologies used, including names and, if applicable, versions of those technologies.
+This diagram must respect the rules of the graphical notation of UML.
+
+## Implementation View
+
+Component Diagram representing the software modules and their dependency relationships.
+The diagram must represent all functional requirements developed. This diagram must respect the rules of the graphical notation of UML.
+
+## Data Model
+
+Data Model of your software. It is suggested to make a standardized relational model.
+
+# Usability analysis
+
+Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.
+
+| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
+| --------------------- | --------------------------- | ------------------------------------- |
+|                       |                             |                                       |
+
+# Repository
+
+In GitHub or AzureDevOps should be the repository with the commits of each of the members.
+In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed).
+
+In the README file indicate:
+
+* The libraries that must be installed before running the program.
+* The commands (with their respective parameters, if required) to install the libraries.
+* The commands (with their respective parameters, if required) to run the program.
+
+# Video
+
+Add the link to the video, ensuring access (YouTube, Vimeo).
+All members must appear at some point in the video.
+Length of the video: Between 00:04:00 and 00:05:00 minutes.
+
+Video structure:
+
+1. Pitch, presented by ONE of the members \[00:01:00 minutes].
+
+   * Team members
+   * Project name
+   * Problem
+   * Solution
+2. Evidence of the application's operation, highlighting the most important functionalities \[00:03:00 minutes].
+3. Evidence of the Product Owner's and/or potential users' perceptions \[00:01:00 minutes].
+
+# Project management
+
+## Backlog
+
+Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.
+
+## Weekly Meetings
+
+Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
+Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded.
+
+## Retrospective
+
+Record Sprint Retrospective after the Sprint Review. Answer the questions:
+
+* What should we continue to do (best practices)?
+* What should we start doing (process improvements)?
+* What should we stop doing (process problems and bottlenecks)?
+
+# Sprint Review
+
+1. Pitch from a single team member.
+2. Demo of functionality by member, they must be the most representative of the problem.
+   Deployed application.
+   Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.

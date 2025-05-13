@@ -80,14 +80,11 @@ Perform a usability analysis of the solution. Capture information of two or thre
 
 # Repository
 
-In GitHub or AzureDevOps should be the repository with the commits of each of the members.
-In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed).
+1. [`requirements.txt`](https://github.com/Maocampog1/Antioquia-Off-the-Map/blob/main/requirements.txt) generated with [`pipreqs`](https://pypi.org/project/pipreqs/) and added optional requirements like django-tailwind[reload].
 
-In the README file indicate:
+2. [`README.md`](https://github.com/Maocampog1/Antioquia-Off-the-Map/blob/main/README.md) with running and installation instructions.
 
-* The libraries that must be installed before running the program.
-* The commands (with their respective parameters, if required) to install the libraries.
-* The commands (with their respective parameters, if required) to run the program.
+3. [`Repository Code Page`](https://github.com/Maocampog1/Antioquia-Off-the-Map) with all the code and commits.
 
 # Video
 

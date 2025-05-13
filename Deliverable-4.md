@@ -74,9 +74,16 @@ Data Model of your software. It is suggested to make a standardized relational m
 
 Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.
 
-| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
-| --------------------- | --------------------------- | ------------------------------------- |
-|                       |                             |                                       |
+| Comment / Observation                                                                                               | Possible improvement action                                                                                  | Improvement implementation (Yes / No) |
+| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------- |
+| Users do not easily notice there is more content on the home page due to the long scroll.                           | Reduce scroll length and add a visual cue (arrow, text) inviting users to continue exploring.                | -------                               |
+| The contrast between text and background makes it hard to read in some sections.                                    | Improve contrast by revising the color palette and applying WCAG standards.                                  | ----------                         |
+| Buttons have inconsistent styles, which creates visual confusion for users.                                         | Standardize button design (color, shape, typography) following a consistent style guide.                     | ---------                        |
+| Users did not clearly understand the value proposition or the problem being solved when navigating or during demos. | Highlight the problem being addressed and the solution provided from the home page and in all presentations. | ---                                   |
+| During user testing, it was noted that the toll module presents information in a way that does not stand out.       | Redesign the toll module to highlight key information such as costs and routes.                              | ------------                          |
+| Users were unsure if the AI module is necessary or adds real value to the experience.                               | Evaluate the actual utility of the AI feature through user testing before implementing it.                   | ------------                          |
+| Login and registration features are needed to allow users to post reviews and generate content.                     | Implement user authentication (login and registration) to enable these features.                             | ------------                          |
+
 
 # Repository
 

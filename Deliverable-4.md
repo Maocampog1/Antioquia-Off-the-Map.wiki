@@ -56,8 +56,11 @@ This diagram must respect the rules of the graphical notation of UML.
 
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/424a97d0-897d-473c-ab9e-2f15fd27c821)
 
-Component Diagram representing the software modules and their dependency relationships.
-The diagram must represent all functional requirements developed. This diagram must respect the rules of the graphical notation of UML.
+# What changed
+
+- The main modification in this sprint was focused on the database layer, where two new tables were added: TravelerCategory and TravelerPost. These tables support new functionalities related to categorizing and displaying posts made by travelers, enhancing the user-generated content capabilities of the system.
+
+- Additionally, visual improvements were implemented by adding the missing logos to the deployment diagram, which contributes to a more professional and cohesive representation of the system's architecture.
 
 ## Data Model
 

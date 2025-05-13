@@ -15,8 +15,11 @@
 6. [Project management](#project-management)
 
    6.1. [Backlog](#backlog)
+
    6.2. [Weekly Meetings](#weekly-meetings)
+
    6.3. [Retrospective](#retrospective)
+
 7. [Sprint Review](#sprint-review)
 
 ---

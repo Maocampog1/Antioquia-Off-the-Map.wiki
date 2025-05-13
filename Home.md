@@ -61,3 +61,6 @@
 15. [UI Kit](UI-Kit)
 16. [Usability Principles](Usability-principles)
 
+### Sprint 4
+
+17. [Elevator Pitch 4](Elevator-Pitch-4)

@@ -13,6 +13,8 @@
    8.1. [Backlog](#backlog)  
    8.2. [Weekly Meetings](#weekly-meetings)  
 
+
+
 ---
 
 ## Project requirements
@@ -44,229 +46,18 @@
 | FR23 | The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. | No |
 | FR24 | The system could provide the user with the ability to access his user profile. | In progress |
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Perfect, you want the <strong>Table of Contents</strong> and immediately after, each section with its title and the description of what should go inside, as in your initial text.</p>
-<p>Here is the complete structure in clean <strong>Markdown</strong>, exactly as you requested:</p>
-<hr>
-<h1>Table of Contents</h1>
-<ol>
-<li>
-<p><a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#project-requirements">Project requirements</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#system-design">System design</a><br>
-2.1. <a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#deployment-view">Deployment View</a><br>
-2.2. <a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#implementation-view">Implementation View</a><br>
-2.3. <a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#data-model">Data Model</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#usability-analysis">Usability analysis</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#repository">Repository</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#video">Video</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#project-management">Project management</a><br>
-6.1. <a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#backlog">Backlog</a><br>
-6.2. <a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#weekly-meetings">Weekly Meetings</a><br>
-6.3. <a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#retrospective">Retrospective</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#sprint-review">Sprint Review</a></p>
-</li>
-</ol>
-<hr>
-<h2>Project requirements</h2>
-<p>[List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the project's development, add them to this table as well. The requirements must be written in the correct format. If a requirement was developed, indicate the sprint in which it was implemented.]</p>
-
-Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint
--- | -- | -- | --
-  |   |   |  
-
-
-<hr>
-<h2>Repository</h2>
-<p>[In GitHub or AzureDevOps should be the repository with the commits of each of the members. In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed). In the README file indicate:</p>
-<ul>
-<li>
-<p>The libraries that must be installed before running the program. The commands (with their respective parameters, if required) to install the libraries.</p>
-</li>
-<li>
-<p>The commands (with their respective parameters, if required) to run the program.]</p>
-</li>
-</ul>
-<hr>
-<h2>Video</h2>
-<p>[Add the link to the video, ensuring access (YouTube, Vimeo).<br>
-All members must appear at some point in the video.<br>
-Length of the video: Between 00:04:00 and 00:05:00 minutes.<br>
-Video structure:</p>
-<ol>
-<li>
-<p>Pitch, presented by ONE of the members [00:01:00 minutes].</p>
-<ul>
-<li>
-<p>Team members</p>
-</li>
-<li>
-<p>Project name</p>
-</li>
-<li>
-<p>Problem</p>
-</li>
-<li>
-<p>Solution</p>
-</li>
-</ul>
-</li>
-<li>
-<p>Evidence of the application's operation, highlighting the most important functionalities [00:03:00 minutes].</p>
-</li>
-<li>
-<p>Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes].]</p>
-</li>
-</ol>
-<hr>
-<h2>Project management</h2>
-<h3>6.1 Backlog</h3>
-<p>[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.]</p>
-<h3>6.2 Weekly Meetings</h3>
-<p>[Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded.]</p>
-<h3>6.3 Retrospective</h3>
-<p>[Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?]</p>
-<hr>
-<h2>Sprint Review</h2>
-<p>[1. Pitch from a single team member.<br>
-2. Demo of functionality by member, they must be the most representative of the problem. Deployed application. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]</p>
-<hr>
-<p>Would you also like a <strong>ready-to-use template for the requirements and backlog tables in the same format?</strong><br>
-If yes, just say "<strong>Yes, template for tables</strong>".</p></body></html><!--EndFragment-->
-</body>
-</html>
-
-## Project management
-
-### Backlog
-- [Sprint backlog](https://github.com/users/Maocampog1/projects/3/views/1?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=166856519&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=Labels)
-
-### Weekly Meetings
-- Weekly 12: 2024-04-23  
-- Weekly 13: 2024-05-02  
-- Weekly 14: 2024-05-07  
-- Weekly 15: 2024-05-14  
-Perfect, you want the **Table of Contents** and immediately after, each section with its title and the description of what should go inside, as in your initial text.
-
-Here is the complete structure in clean **Markdown**, exactly as you requested:
-
----
-
 # Table of Contents
 
-1. [[Project requirements](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#project-requirements)](#project-requirements)
-2. [[System design](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#system-design)](#system-design)
-   2.1. [[Deployment View](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#deployment-view)](#deployment-view)
-   2.2. [[Implementation View](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#implementation-view)](#implementation-view)
-   2.3. [[Data Model](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#data-model)](#data-model)
-3. [[Usability analysis](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#usability-analysis)](#usability-analysis)
-4. [[Repository](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#repository)](#repository)
-5. [[Video](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#video)](#video)
-6. [[Project management](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#project-management)](#project-management)
-   6.1. [[Backlog](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#backlog)](#backlog)
-   6.2. [[Weekly Meetings](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#weekly-meetings)](#weekly-meetings)
-   6.3. [[Retrospective](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#retrospective)](#retrospective)
-7. [[Sprint Review](https://chatgpt.com/c/682341a1-4abc-800a-8f02-c006f0430d53#sprint-review)](#sprint-review)
-
----
-
-## Project requirements
-
-\[List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the project's development, add them to this table as well. The requirements must be written in the correct format. If a requirement was developed, indicate the sprint in which it was implemented.]
-
-| Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint |
-| ---------------------- | ----------------------- | -------------------- | ------ |
-|                        |                         |                      |        |
-
----
-
-## System design
-
-### 2.1 Deployment View
-
-\[Deployment Diagram illustrating how the different elements of the system (physical product, software, hardware, networks) are integrated to provide the required functionality. Include the technologies used, including names and, if applicable, versions of those technologies. This diagram must respect the rules of the graphical notation of UML.]
-
-### 2.2 Implementation View
-
-\[Component Diagram representing the software modules and their dependency relationships. The diagram must represent all functional requirements developed. This diagram must respect the rules of the graphical notation of UML.]
-
-### 2.3 Data Model
-
-\[Data Model of your software. It is suggested to make a standardized relational model.]
-
----
-
-## Usability analysis
-
-\[Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.]
-
-| Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
-| --------------------- | --------------------------- | ------------------------------------- |
-|                       |                             |                                       |
-
----
-
-## Repository
-
-\[In GitHub or AzureDevOps should be the repository with the commits of each of the members. In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed). In the README file indicate:
-
-* The libraries that must be installed before running the program. The commands (with their respective parameters, if required) to install the libraries.
-* The commands (with their respective parameters, if required) to run the program.]
-
----
-
-## Video
-
-\[Add the link to the video, ensuring access (YouTube, Vimeo).
-All members must appear at some point in the video.
-Length of the video: Between 00:04:00 and 00:05:00 minutes.
-Video structure:
-
-1. Pitch, presented by ONE of the members \[00:01:00 minutes].
-
-   * Team members
-   * Project name
-   * Problem
-   * Solution
-2. Evidence of the application's operation, highlighting the most important functionalities \[00:03:00 minutes].
-3. Evidence of the Product Owner's and/or potential users' perceptions \[00:01:00 minutes].]
-
----
-
-## Project management
-
-### 6.1 Backlog
-
-\[Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.]
-
-### 6.2 Weekly Meetings
-
-\[Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded.]
-
-### 6.3 Retrospective
-
-\[Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?]
-
----
-
-## Sprint Review
-
-\[1. Pitch from a single team member.
-2\. Demo of functionality by member, they must be the most representative of the problem. Deployed application. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
-
----
-
-Would you also like a **ready-to-use template for the requirements and backlog tables in the same format?**
-If yes, just say "**Yes, template for tables**".
+1. [Project requirements](#project-requirements)
+2. [System design](#system-design)
+   2.1. [Deployment View](#deployment-view)
+   2.2. [Implementation View](#implementation-view)
+   2.3. [Data Model](#data-model)
+3. [Usability analysis](#usability-analysis)
+4. [Repository](#repository)
+5. [Video](#video)
+6. [Project management](#project-management)
+   6.1. [Backlog](#backlog)
+   6.2. [Weekly Meetings](#weekly-meetings)
+   6.3. [Retrospective](#retrospective)
+7. [Sprint Review](#sprint-review)

@@ -57,10 +57,14 @@ This diagram must respect the rules of the graphical notation of UML.
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/424a97d0-897d-473c-ab9e-2f15fd27c821)
 
 # What changed
+- The statistics app was removed from the component diagram because it was never used.
+- The FR09: Personalized Recommendations requirement was later added to the destinations app.
 
-- The main modification in this sprint was focused on the database layer, where two new tables were added: TravelerCategory and TravelerPost. These tables support new functionalities related to categorizing and displaying posts made by travelers, enhancing the user-generated content capabilities of the system.
+- The FR16: Moderation System, which handles content censorship, was also added to the destinations app.
 
-- Additionally, visual improvements were implemented by adding the missing logos to the deployment diagram, which contributes to a more professional and cohesive representation of the system's architecture.
+- The FR24: User Profile requirement was implemented in the user app.
+
+- The FR19: Favorites System was implemented in the destinations app.
 
 ## Data Model
 

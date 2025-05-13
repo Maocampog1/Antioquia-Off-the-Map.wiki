@@ -1,22 +1,20 @@
+
 # Table of Contents
-1. [Project requirements](#project-requirements)  
-2. [Infographic](#infographic)  
-3. [System design](#system-design)  
-   3.1. [Deployment View](#deployment-view)  
-   3.2. [Implementation View](#implementation-view)  
-   3.3. [Data Model](#data-model)  
-4. [Usability analysis](#usability-analysis)  
-5. [Future work](#future-work)  
-6. [Repository](#repository)  
-7. [Video](#video)  
-8. [Project management](#project-management)  
-   8.1. [Backlog](#backlog)  
-   8.2. [Weekly Meetings](#weekly-meetings)  
-
-
+1. [Project requirements](#project-requirements)
+2. [System design](#system-design)
+   2.1. [Deployment View](#deployment-view)
+   2.2. [Implementation View](#implementation-view)
+   2.3. [Data Model](#data-model)
+3. [Usability analysis](#usability-analysis)
+4. [Repository](#repository)
+5. [Video](#video)
+6. [Project management](#project-management)
+   6.1. [Backlog](#backlog)
+   6.2. [Weekly Meetings](#weekly-meetings)
+   6.3. [Retrospective](#retrospective)
+7. [Sprint Review](#sprint-review)
 
 ---
-
 ## Project requirements
 
 | Requirement identifier | Requirement | Developed |
@@ -45,19 +43,3 @@
 | FR22 | The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. | No |
 | FR23 | The system could provide a ranking badge system to reward active users based on contributions, reviews, and interactions. | No |
 | FR24 | The system could provide the user with the ability to access his user profile. | In progress |
-
-# Table of Contents
-
-1. [Project requirements](#project-requirements)
-2. [System design](#system-design)
-   2.1. [Deployment View](#deployment-view)
-   2.2. [Implementation View](#implementation-view)
-   2.3. [Data Model](#data-model)
-3. [Usability analysis](#usability-analysis)
-4. [Repository](#repository)
-5. [Video](#video)
-6. [Project management](#project-management)
-   6.1. [Backlog](#backlog)
-   6.2. [Weekly Meetings](#weekly-meetings)
-   6.3. [Retrospective](#retrospective)
-7. [Sprint Review](#sprint-review)

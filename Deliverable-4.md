@@ -114,8 +114,9 @@ Requirements in the requested structure and with acceptance criteria, updated st
 
 ## Weekly Meetings
 
-Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
-Meetings with the Product Owner must be recorded. Follow-up activities with project managers should be participated in and recorded.
+- [[Weekly 13: 2025‐04‐29](https://github.com/Maocampog1/Antioquia-Off-the-Map/wiki/Home/Weekly-13)](Weekly-13)
+- [[Weekly 14: 2025‐05‐06](https://github.com/Maocampog1/Antioquia-Off-the-Map/wiki/Home/Weekly-14)](Weekly-14)
+- [[Weekly 15: 2025‐05‐13](https://github.com/Maocampog1/Antioquia-Off-the-Map/wiki/Home/Weekly-15)](Weekly-15)
 
 ## Retrospective
 

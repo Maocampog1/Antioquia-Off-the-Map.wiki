@@ -2,9 +2,13 @@
 # Table of Contents
 1. [Project requirements](#project-requirements)
 2. [System design](#system-design)
+
    2.1. [Deployment View](#deployment-view)
+
    2.2. [Implementation View](#implementation-view)
+
    2.3. [Data Model](#data-model)
+
 3. [Usability analysis](#usability-analysis)
 4. [Repository](#repository)
 5. [Video](#video)

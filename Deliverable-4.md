@@ -120,11 +120,8 @@ Requirements in the requested structure and with acceptance criteria, updated st
 
 ## Retrospective
 
-Record Sprint Retrospective after the Sprint Review. Answer the questions:
+- [Retrospective 4](./Retrospective_4)
 
-* What should we continue to do (best practices)?
-* What should we start doing (process improvements)?
-* What should we stop doing (process problems and bottlenecks)?
 
 # Sprint Review
 

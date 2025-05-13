@@ -129,7 +129,7 @@ Link Backlog: https://github.com/users/Maocampog1/projects/3/views/1
 
 # Sprint Review
 
-1. Pitch from a single team member.
+1. [Elevator pitch IV](Elevator-Pitch-4)
 2. Demo of functionality by member, they must be the most representative of the problem.
    Deployed application.
    Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.

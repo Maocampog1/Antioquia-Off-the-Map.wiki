@@ -107,7 +107,7 @@ Video structure:
 
 ## Backlog
 
-Requirements in the requested structure and with acceptance criteria, updated status, tasks and responsible individuals.
+Link Backlog: https://github.com/users/Maocampog1/projects/3/views/1
 
 ## Weekly Meetings
 

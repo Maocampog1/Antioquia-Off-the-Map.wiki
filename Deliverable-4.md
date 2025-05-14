@@ -75,7 +75,12 @@
 
 ## Data Model
 
-Data Model of your software. It is suggested to make a standardized relational model.
+![image](https://github.com/user-attachments/assets/32568ab7-2a0d-4075-b150-f4a4577f12e3)
+
+# What changed
+- The table Favorite was created, with fields: id, created_at, municipality (foreign key) user, (foreign key).
+- The table user was updated with the fields: bio, profile_picture, birth_date, location.
+- The table Restaurant was updated with the field image.
 
 # Usability analysis
 

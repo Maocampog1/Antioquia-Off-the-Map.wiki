@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/0750181b-4fc3-4595-a002-65cc836a0c0e)
+
 # Maria Alejandra Ocampo
 ## What did you do last week?
 Last week, I completely finished my functionality and started working on delivery 4.

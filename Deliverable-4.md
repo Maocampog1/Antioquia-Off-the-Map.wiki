@@ -49,7 +49,8 @@
 ## Deployment View
 ![deployment drawio (1)](https://github.com/user-attachments/assets/90069329-5f0c-42a4-a8cd-7b1f6e0192c3)
 
-### What changed
+## What changed
+---
 
 - We removed the tables that were no longer used.
 

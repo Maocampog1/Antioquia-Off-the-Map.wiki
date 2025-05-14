@@ -49,9 +49,15 @@
 ## Deployment View
 ![deployment drawio (1)](https://github.com/user-attachments/assets/90069329-5f0c-42a4-a8cd-7b1f6e0192c3)
 
-Deployment Diagram illustrating how the different elements of the system (physical product, software, hardware, networks) are integrated to provide the required functionality.
-Include the technologies used, including names and, if applicable, versions of those technologies.
-This diagram must respect the rules of the graphical notation of UML.
+### What changed
+
+- We removed the tables that were no longer used.
+
+- We changed the deployment platform from GCP to AWS.
+
+- We updated the libraries used in the project.
+
+- We corrected the names of the database tables to match the actual implementation.
 
 ## Implementation View
 

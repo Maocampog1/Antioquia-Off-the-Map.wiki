@@ -35,9 +35,10 @@ Not really. It just feels nostalgic to finish the project because it was very fu
 
 # Camilo Salazar  
 ## What did you do last week?
-
+Last week, I focused on researching how to implement my requirement, fixing some issues on the website, and making small improvements to its functionality.
 
 ## What will you do this week?
-
+This week, I will focus on completing my requirement and making sure it works as expected.
 
 ## Is there an obstacle? 
+Yes — I’m currently working on several other projects, which limits the amount of time I can dedicate to this one.

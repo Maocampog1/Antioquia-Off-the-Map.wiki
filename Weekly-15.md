@@ -23,14 +23,15 @@ Not really. It just feels nostalgic to finish the project because it was very fu
 
 
 # Santiago Gomez  
-## What did you do last week?
 
+## What did you do last week?  
+Last week, I completed my requirements and user profile, and I conducted a usability analysis with two potential users based on the teacher's recommendations.
 
-## What will you do this week?
+## What will you do this week?  
+Finish the project! :D I will work on all the recommendations given by the potential users and improve the visual aspect of the project by adding icons and animations. I will also ensure that the project works perfectly for the presentation and complete the deployment.
 
-
-## Is there an obstacle?
-
+## Is there an obstacle?  
+I'm a bit sad about finishing the project. :(
 
 
 # Camilo Salazar  

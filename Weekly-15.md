@@ -13,13 +13,13 @@ Not really. It just feels nostalgic to finish the project because it was very fu
 
 # Juan Esteban Alzate  
 ## What did you do last week?  
-
+I finish my requeriment and i started the diagram component
 
 ## What will you do this week?  
-
+Pollish all the little things asigment to me on microsoft planner
 
 ## Is there an obstacle?  
-
+not really just a little bit nostalgic for finish this project ;(
 
 
 # Santiago Gomez  
